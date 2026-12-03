@@ -22,8 +22,8 @@ html {
 body {
     margin: 0;
     font-family: system-ui, Arial, sans-serif;
-    background-color: var(--smoky-espresso);
-    color: var(--warm-cream);
+    background-color: #FBE7E8;
+    color: #38332F;
 }
 
 a {
@@ -520,6 +520,12 @@ a {
     padding: 40px 5%;
     max-width: 1200px;
     margin: 40px auto;
+    animation: updatesReveal 700ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@keyframes updatesReveal {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
 }
 
 .updates-section h2 {
@@ -546,6 +552,29 @@ a {
 
 .update-slide.active-slide {
     display: grid; /* Only show active slide */
+    animation: updateSlideReveal 550ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@keyframes updateSlideReveal {
+    from { opacity: 0; transform: translateX(18px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+.update-slide.active-slide .update-image img {
+    animation: updateImageReveal 800ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@keyframes updateImageReveal {
+    from { transform: scale(1.045); }
+    to { transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .updates-section,
+    .update-slide.active-slide,
+    .update-slide.active-slide .update-image img {
+        animation: none;
+    }
 }
 
 /* Left Image Area */
