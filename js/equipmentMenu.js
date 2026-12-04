@@ -7,12 +7,12 @@
 
     const groups = [
        { id: 'all-items', label: 'All Items', match: function () { return true; } },
-        { id: 'feeding-bowls', label: 'Feeding Bowls', match: function (p) { return p.category === 'feeding-bowls'; } },
-        { id: 'automatic-feeders', label: 'Automatic Feeders', match: function (p) { return p.category === 'automatic-feeders'; } },
-        { id: 'water', label: 'Water', match: function (p) { return p.category === 'water'; } },
-        { id: 'travel-accessories', label: 'Travel Accessories', match: function (p) { return p.category === 'travel-accessories'; } },
-        { id: 'other-accessories', label: 'Other Accessories', match: function (p) { return p.category === 'other-accessories'; } },
-        { id: 'feeding-mats', label: 'Feeding Mats', match: function (p) { return p.category === 'feeding-mats'; } }
+        { id: 'pour-over-drippers', label: 'Feeding Bowls', match: function (p) { return p.group=== 'feeding-bowls'; } },
+        { id: 'automatic-feeders', label: 'Feeding Stations', match: function (p) { return p.group === 'feeding-stations'; } },
+        { id: 'grinders-scales', label: 'Water', match: function (p) { return p.group === 'water'; } },
+        { id: 'milk-frothers-kettles', label: 'Travel', match: function (p) { return p.group === 'travel'; } },
+        { id: 'mugs-cups', label: 'Storage', match: function (p) { return p.group === 'storage'; } },
+        { id: 'cleaning-maintenance', label: 'Accessories', match: function (p) { return p.group === 'accessories'; } }
     ];
 
     const swiperInstances = [];

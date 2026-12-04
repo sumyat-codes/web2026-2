@@ -6,15 +6,23 @@
       "images/generated-images/equipment/101-RaisedDoubleBowlSetSide.jpg",
       "images/generated-images/equipment/101-RaisedDoubleBowlSetBack.jpg"
     ],
-    "name": "Cyber-Pour Matte Black V60 Dripper",
-    "category": "Pour-Over & Drippers",
+     "name": "Raised Double Bowl Set",
+    "category": "Feeding Bowls",
     "price": 28.00,
     "rating": 4.9,
-    "brand": "Hario x Bean Boutique",
-    "description": "Ceramic V60 dripper engineered with internal spiral ribs for optimal flow control and maximum clarity in light roasts.",
-    "features": ["Heat-retentive ceramic", "Spiral internal ribs", "Includes measuring scoop"],
-    "benefits": "Delivers bright, clean acidity and floral note separation.",
-    "compatibility": "V60 02 Paper Filters"
+    "brand": "PAWLY",
+    "description": "A raised double-bowl station that keeps food and water organized in one convenient feeding space.",
+    "features": [
+      "Raised feeding design",
+      "Two separate stainless steel bowls",
+      "Suitable for food and water"
+    ],
+    "benefits": [
+      "Keeps food and water organized in one station",
+      "Raised position can make feeding setup more comfortable",
+      "Separate bowls simplify daily feeding"
+    ],
+    "compatibility": "Dogs and cats; choose a suitable stand height and bowl capacity"
   },
   {
     "id": 102,
@@ -23,15 +31,23 @@
       "images/generated-images/equipment/102-StainlessSteelPetBowlSide.jpg",
       "images/generated-images/equipment/102-StainlessSteelPetBowlBack.jpg"
     ],
-    "name": "Neon Glass Chemex Pour-Over (6-Cup)",
-    "category": "Pour-Over & Drippers",
-    "price": 46.50,
+     "name": "Stainless Steel Pet Bowl",
+    "category": "Feeding Bowls",
+    "price": 46.5,
     "rating": 4.8,
-    "brand": "Chemex",
-    "description": "Iconic non-porous borosilicate glass carafe fitted with a dark walnut collar and cyan silicone accent ties.",
-    "features": ["Borosilicate non-porous glass", "Polished wood collar", "Capacity: 900ml"],
-    "benefits": "Filters out heavy oils and sediment for ultra-pure coffee flavor.",
-    "compatibility": "Chemex Bonded Filters"
+    "brand": "PAWLY",
+    "description": "A durable stainless steel bowl for serving everyday meals or drinking water.",
+    "features": [
+      "Stainless steel construction",
+      "Rust-resistant and durable",
+      "Easy to clean"
+    ],
+    "benefits": [
+      "Durable everyday feeding",
+      "Smooth surface is easy to wash",
+      "Suitable for serving food or water"
+    ],
+    "compatibility": "Dogs and cats; select a size suitable for your pet"
   },
   {
     "id": 103,
@@ -40,15 +56,23 @@
       "images/generated-images/equipment/103-CreamicFeedingBowlSide.jpg",
       "images/generated-images/equipment/103-CreamicFeedingBowlBack.jpg"
     ],
-    "name": "Lo-Fi Wave Stainless Flat-Bottom Dripper",
-    "category": "Pour-Over & Drippers",
-    "price": 32.00,
+     "name": "Ceramic Feeding Bowl",
+    "category": "Feeding Bowls",
+    "price": 32.0,
     "rating": 4.7,
-    "brand": "Kalita Wave",
-    "description": "Stainless steel flat-bottom dripper with three extraction holes for consistent, foolproof pour-over brewing.",
-    "features": ["3-hole extraction design", "Durable stainless steel", "Compact footprint"],
-    "benefits": "Reduces channeling for uniform flavor extraction.",
-    "compatibility": "Kalita 185 Wave Filters"
+    "brand": "PAWLY",
+    "description": "A simple ceramic feeding bowl with a smooth surface for everyday food or water.",
+    "features": [
+      "Smooth ceramic surface",
+      "Stable everyday design",
+      "Easy to clean"
+    ],
+    "benefits": [
+      "Smooth ceramic surface for everyday meals",
+      "Simple bowl design fits a feeding area",
+      "Easy routine cleaning"
+    ],
+    "compatibility": "Cats and dogs; choose a suitable bowl capacity"
   },
   {
     "id": 104,
@@ -57,15 +81,23 @@
       "images/generated-images/equipment/104-SlowFeederBowlSide.jpg",
       "images/generated-images/equipment/104-SlowFeederBowlBack.jpg"
     ],
-    "name": "Synth-Brew Origami Ceramic Dripper",
-    "category": "Pour-Over & Drippers",
-    "price": 38.00,
+     "name": "Slow Feeder Bowl",
+    "category": "Feeding Bowls",
+    "price": 38.0,
     "rating": 4.9,
-    "brand": "Origami",
-    "description": "20-fold pleated Mino ceramic dripper designed in Japan to let you control speed via filter choice.",
-    "features": ["Mino-yaki ceramic", "20 vertical grooves", "Uses both conical & flat filters"],
-    "benefits": "Versatile flow rate adjustment for customizable cups.",
-    "compatibility": "V60-02 or Wave 185 Filters"
+    "brand": "PAWLY",
+    "description": "A maze-style slow feeder that encourages pets to eat at a more measured pace.",
+    "features": [
+      "Maze slow-feeding design",
+      "Encourages paced eating",
+      "Non-slip base"
+    ],
+    "benefits": [
+      "Encourages slower-paced eating",
+      "Makes mealtime more engaging",
+      "Helps reduce gulping by adding obstacles"
+    ],
+    "compatibility": "Dogs and cats who benefit from slower-paced meals; choose a suitable size"
   },
   {
     "id": 105,
@@ -74,661 +106,929 @@
       "images/generated-images/equipment/105-AutomaticPetFeederSide.jpg",
       "images/generated-images/equipment/105-AutomaticPetFeederBack.jpg"
     ],
-    "name": "Aesthetic Glass Decanter Server (600ml)",
-    "category": "Pour-Over & Drippers",
-    "price": 24.00,
-    "rating": 4.6,
-    "brand": "Bean Boutique",
-    "description": "Thermal-shock resistant glass range server topped with a silicon-sealed lid to lock in heat and aroma.",
-    "features": ["600ml capacity", "Measurement indicators", "Ergonomic pour spout"],
-    "benefits": "Keeps brewed coffee hot while serving multiple cups.",
-    "compatibility": "Fits all standard pour-over drippers"
+     "name": "Slow Feeder Bowl",
+    "category": "Feeding Bowls",
+    "price": 38.0,
+    "rating": 4.9,
+    "brand": "PAWLY",
+    "description": "A maze-style slow feeder that encourages pets to eat at a more measured pace.",
+    "features": [
+      "Maze slow-feeding design",
+      "Encourages paced eating",
+      "Non-slip base"
+    ],
+    "benefits": [
+      "Encourages slower-paced eating",
+      "Makes mealtime more engaging",
+      "Helps reduce gulping by adding obstacles"
+    ],
+    "compatibility": "Dogs and cats who benefit from slower-paced meals; choose a suitable size"
   },
   {
     "id": 106,
     "imagesSrc": [
-      "images/generated-images/equipment/106-glitch-free-immersion-clever-dripper-main.png",
-      "images/generated-images/equipment/106-glitch-free-immersion-clever-dripper-side.png",
-      "images/generated-images/equipment/106-glitch-free-immersion-clever-dripper-back.png"
+      "images/generated-images/equipment/106-AutomaticWaterFountainMain.jpg",
+      "images/generated-images/equipment/106-AutomaticWaterFountainSide.jpg",
+      "images/generated-images/equipment/106-AutomaticWaterFountainBack.jpg"
     ],
-    "name": "Glitch-Free Immersion Clever Dripper",
-    "category": "Pour-Over & Drippers",
-    "price": 30.00,
+    "name": "Automatic Water Fountain",
+    "category": "Water",
+    "price": 30.0,
     "rating": 4.8,
-    "brand": "Clever",
-    "description": "Combines French Press full-body immersion with the sediment-free clarity of paper filter drip brewing.",
-    "features": ["Shut-off valve mechanism", "BPA-free Eastman Tritan plastic", "18oz volume"],
-    "benefits": "Extremely forgiving; ideal for easy, repeatable morning coffee.",
-    "compatibility": "#4 Standard Cone Filters"
+    "brand": "PAWLY",
+    "description": "A circulating water fountain that provides a convenient drinking station for pets.",
+    "features": [
+      "Circulating water design",
+      "Water reservoir",
+      "Everyday hydration"
+    ],
+    "benefits": [
+      "Circulates drinking water",
+      "Provides a dedicated hydration station",
+      "Reservoir supports everyday water access"
+    ],
+    "compatibility": "Cats and dogs; check capacity and dimensions"
   },
   {
     "id": 107,
     "imagesSrc": [
-      "images/generated-images/equipment/107-cyber-brew-aeropress-clear-edition-main.png",
-      "images/generated-images/equipment/107-cyber-brew-aeropress-clear-edition-side.png",
-      "images/generated-images/equipment/107-cyber-brew-aeropress-clear-edition-back.png"
+            "images/generated-images/equipment/107-GravityWaterDispenserMain.jpg",
+      "images/generated-images/equipment/107-GravityWaterDispenserSide.jpg",
+      "images/generated-images/equipment/107-GravityWaterDispenserBack.jpg"
     ],
-    "name": "Cyber-Brew Aeropress Clear Edition",
-    "category": "Espresso & Manual Brewers",
+     "name": "Gravity Water Dispenser",
+    "category": "Water",
     "price": 49.95,
     "rating": 4.9,
-    "brand": "AeroPress",
-    "description": "Shatterproof clear Tritan manual press delivering smooth, rich coffee under gentle air pressure in under two minutes.",
-    "features": ["Shatterproof Tritan body", "Rapid 1-minute press", "Includes 100 micro-filters"],
-    "benefits": "Low acidity, smooth profile, and ideal travel companion.",
-    "compatibility": "AeroPress Micro-Filters / Metal Mesh"
+    "brand": "PAWLY",
+    "description": "A gravity-fed dispenser that replenishes the drinking bowl as your pet drinks.",
+    "features": [
+      "Gravity-fed water supply",
+      "Refillable reservoir",
+      "Convenient hydration"
+    ],
+    "benefits": [
+      "Automatically replenishes the drinking bowl by gravity",
+      "Convenient refillable water supply",
+      "Helps keep water available"
+    ],
+    "compatibility": "Cats and dogs; choose a capacity suitable for your pet"
   },
   {
     "id": 108,
     "imagesSrc": [
-      "images/generated-images/equipment/108-smoky-velvet-french-press-1-liter-main.png",
-      "images/generated-images/equipment/108-smoky-velvet-french-press-1-liter-side.png",
-      "images/generated-images/equipment/108-smoky-velvet-french-press-1-liter-back.png"
+      "images/generated-images/equipment/108-GravityFoodDispenserMain.jpg",
+      "images/generated-images/equipment/108-GravityFoodDispenserSide.jpg",
+      "images/generated-images/equipment/108-GravityFoodDispenserBack.jpg"
     ],
-    "name": "Smoky Velvet French Press (1 Liter)",
-    "category": "Espresso & Manual Brewers",
-    "price": 36.00,
+     "name": "Gravity Food Dispenser",
+    "category": "Food Storage & Dispensers",
+    "price": 36.0,
     "rating": 4.7,
-    "brand": "Bodum x Bean Boutique",
-    "description": "Heavy-duty double-wall glass press with a matte dark plum frame and fine stainless steel plunger filter.",
-    "features": ["4-level stainless filter system", "Borosilicate glass carafe", "1L (34oz) yield"],
-    "benefits": "Retains coffee essential oils for deep, robust mouthfeel.",
-    "compatibility": "Coarse ground coffee beans"
+    "brand": "PAWLY",
+    "description": "A gravity food dispenser that releases dry food into the bowl as your pet eats.",
+    "features": [
+      "Gravity-fed food supply",
+      "Refillable food reservoir",
+      "Convenient dispensing"
+    ],
+    "benefits": [
+      "Feeds dry kibble into the bowl by gravity",
+      "Refillable food storage",
+      "Convenient access to dry food"
+    ],
+    "compatibility": "Cats and dogs; use with compatible dry food"
   },
   {
     "id": 109,
     "imagesSrc": [
-      "images/generated-images/equipment/109-neon-lit-stovetop-moka-express-6-cup-main.png",
-      "images/generated-images/equipment/109-neon-lit-stovetop-moka-express-6-cup-side.png",
-      "images/generated-images/equipment/109-neon-lit-stovetop-moka-express-6-cup-back.png"
+      "images/generated-images/equipment/109-CollapsibleTravelFeedingBowlMain.jpg",
+      "images/generated-images/equipment/109-CollapsibleTravelFeedingBowlSide.jpg",
+      "images/generated-images/equipment/109-CollapsibleTravelFeedingBowlBack.jpg"
     ],
-    "name": "Neon-Lit Stovetop Moka Express (6-Cup)",
-    "category": "Espresso & Manual Brewers",
-    "price": 42.00,
+      "name": "Collapsible Travel Feeding Bowl",
+    "category": "Travel Accessories",
+    "price": 42.0,
     "rating": 4.8,
-    "brand": "Bialetti",
-    "description": "Classic Italian stovetop espresso maker upgraded with heat-resistant matte black paint and neon cyan valve accent.",
-    "features": ["Food-grade aluminum body", "Patented safety valve", "6 espresso shot capacity"],
-    "benefits": "Produces thick, syrupy stovetop espresso for home lattes.",
-    "compatibility": "Gas, Electric, Ceramic stovetops"
+    "brand": "PAWLY",
+    "description": "A space-saving collapsible bowl for offering food or water while travelling with your pet.",
+    "features": [
+      "Collapsible design",
+      "Portable for travel",
+      "For food or water"
+    ],
+    "benefits": [
+      "Folds down for compact storage",
+      "Useful for walks and trips",
+      "Can be used for food or water"
+    ],
+    "compatibility": "Dogs and cats during walks, trips, and outdoor activities"
   },
   {
     "id": 110,
     "imagesSrc": [
-      "images/generated-images/equipment/110-vaporwave-lever-hand-espresso-maker-main.png",
-      "images/generated-images/equipment/110-vaporwave-lever-hand-espresso-maker-side.png",
-      "images/generated-images/equipment/110-vaporwave-lever-hand-espresso-maker-back.png"
+      "images/generated-images/equipment/110-ProtableWaterBottleMain.jpg",
+      "images/generated-images/equipment/110-ProtableWaterBottleSide.jpg",
+      "images/generated-images/equipment/110-ProtableWaterBottleBack.jpg"
     ],
-    "name": "Vaporwave Lever Hand Espresso Maker",
-    "category": "Espresso & Manual Brewers",
-    "price": 185.00,
+    "name": "Portable Water Bottle",
+    "category": "Travel Accessories",
+    "price": 185.0,
     "rating": 4.9,
-    "brand": "Flair Espresso",
-    "description": "Manual lever espresso press capable of generating up to 9 bars of pressure for true cafe-quality crema at home.",
-    "features": ["100% manual lever pressure", "Detachable brew head", "Custom travel case included"],
-    "benefits": "Complete manual control over flow rate, pressure, and pre-infusion.",
-    "compatibility": "Finely ground espresso beans"
+    "brand": "PAWLY",
+    "description": "A portable water bottle that makes it easier to offer fresh water away from home.",
+    "features": [
+      "Portable water storage",
+      "Designed for on-the-go use",
+      "Convenient drinking access"
+    ],
+    "benefits": [
+      "Makes water easier to offer while travelling",
+      "Portable hydration for outings",
+      "Convenient drinking access"
+    ],
+    "compatibility": "Dogs and cats on walks and trips; check bottle capacity"
   },
   {
     "id": 111,
     "imagesSrc": [
-      "images/generated-images/equipment/111-retro-vacuum-syphon-coffee-maker-main.png",
-      "images/generated-images/equipment/111-retro-vacuum-syphon-coffee-maker-side.png",
-      "images/generated-images/equipment/111-retro-vacuum-syphon-coffee-maker-back.png"
+      "images/generated-images/equipment/111-FoodStorageContainerMain.jpg",
+      "images/generated-images/equipment/111-FoodStorageContainerSide.jpg",
+      "images/generated-images/equipment/111-FoodStorageContainerBack.jpg"
     ],
-    "name": "Retro Vacuum Syphon Coffee Maker",
-    "category": "Espresso & Manual Brewers",
-    "price": 75.00,
+    "name": "Food Storage Container",
+    "category": "Food Storage",
+    "price": 75.0,
     "rating": 4.6,
-    "brand": "Hario Syphon",
-    "description": "Show-stopping vacuum extraction coffee maker that utilizes vapor pressure to deliver a ultra-clean cup.",
-    "features": ["Heat-resistant glass globes", "Alcohol burner included", "Cloth filter system"],
-    "benefits": "Enhances sweet aromas and delicate tasting notes.",
-    "compatibility": "Cloth or Stainless Syphon Filters"
+    "brand": "PAWLY",
+    "description": "A storage container for keeping your pet's dry food organized between meals.",
+    "features": [
+      "Food storage",
+      "Helps keep food organized",
+      "Reusable container"
+    ],
+    "benefits": [
+      "Keeps dry food stored between meals",
+      "Helps organize pet food",
+      "Reusable storage solution"
+    ],
+    "compatibility": "For storing compatible dry pet food"
   },
   {
     "id": 112,
     "imagesSrc": [
-      "images/generated-images/equipment/112-cyber-cold-brew-drip-tower-main.png",
-      "images/generated-images/equipment/112-cyber-cold-brew-drip-tower-side.png",
-      "images/generated-images/equipment/112-cyber-cold-brew-drip-tower-back.png"
+      "images/generated-images/equipment/112-MeasuringScoopMain.jpg",
+      "images/generated-images/equipment/112-MeasuringScoopSide.jpg",
+      "images/generated-images/equipment/112-MeasuringScoopBack.jpg"
     ],
-    "name": "Cyber Cold Brew Drip Tower",
-    "category": "Espresso & Manual Brewers",
-    "price": 89.00,
+    "name": "Measuring Scoop",
+    "category": "Feeding Accessories",
+    "price": 89.0,
     "rating": 4.8,
-    "brand": "Bean Boutique",
-    "description": "Dutch-style slow drip cold brewer featuring adjustable valve dripping over ground coffee into a sleek carafe.",
-    "features": ["Precision drip speed valve", "Stainless steel mesh filter", "600ml yield"],
-    "benefits": "Produces silky, natural sweet cold brew with zero bitterness.",
-    "compatibility": "Medium-coarse coffee grounds"
+    "brand": "PAWLY",
+    "description": "A measuring scoop that helps portion dry pet food consistently.",
+    "features": [
+      "Convenient portioning",
+      "Easy to handle",
+      "For dry pet food"
+    ],
+    "benefits": [
+      "Helps portion dry food consistently",
+      "Easy to handle during meal preparation",
+      "Supports following feeding-guide portions"
+    ],
+    "compatibility": "For pet owners portioning dry food"
   },
   {
     "id": 113,
     "imagesSrc": [
-      "images/generated-images/equipment/113-precision-conical-burr-precision-hand-grinder-main.png",
-      "images/generated-images/equipment/113-precision-conical-burr-precision-hand-grinder-side.png",
-      "images/generated-images/equipment/113-precision-conical-burr-precision-hand-grinder-back.png"
+       "images/generated-images/equipment/113-FeedingMatMain.jpg",
+      "images/generated-images/equipment/113-FeedingMatSide.jpg",
+      "images/generated-images/equipment/113-FeedingMatBack.jpg"
     ],
-    "name": "Precision Conical Burr Precision Hand Grinder",
-    "category": "Grinders & Scales",
-    "price": 95.00,
+     "name": "Feeding Mat",
+    "category": "Feeding Mats",
+    "price": 95.0,
     "rating": 4.9,
-    "brand": "1Zpresso",
-    "description": "Heavy-duty aluminum hand grinder with 38mm stainless steel burrs and dual-bearing positioning for uniform grinds.",
-    "features": ["CNC stainless steel burrs", "30 micro-click adjustments", "Wooden grip handle"],
-    "benefits": "Zero static, near-zero retention, ultra-uniform particles.",
-    "compatibility": "Espresso, Pour-over, French Press"
+    "brand": "PAWLY",
+    "description": "A feeding mat that helps keep the area around your pet's bowls tidy.",
+    "features": [
+      "Protects feeding area",
+      "Helps catch spills",
+      "Easy to clean"
+    ],
+    "benefits": [
+      "Helps protect the floor around bowls",
+      "Catches everyday feeding mess",
+      "Easy to wipe or wash"
+    ],
+    "compatibility": "Cats and dogs; place beneath bowls"
   },
   {
     "id": 114,
     "imagesSrc": [
-      "images/generated-images/equipment/114-neon-digital-espresso-scale-with-timer-main.png",
-      "images/generated-images/equipment/114-neon-digital-espresso-scale-with-timer-side.png",
-      "images/generated-images/equipment/114-neon-digital-espresso-scale-with-timer-back.png"
+      "images/generated-images/equipment/114-DoubleFeedingStationMain.jpg",
+      "images/generated-images/equipment/114-DoubleFeedingStationSide.jpg",
+      "images/generated-images/equipment/114-DoubleFeedingStationBack.jpg"
     ],
-    "name": "Neon Digital Espresso Scale with Timer",
-    "category": "Grinders & Scales",
-    "price": 45.00,
+     "name": "Double Feeding Station",
+    "category": "Feeding Bowls",
+    "price": 45.0,
     "rating": 4.8,
-    "brand": "Timemore",
-    "description": "Water-resistant digital coffee scale with 0.1g accuracy, hidden LED backlighting, and built-in auto timer.",
-    "features": ["0.1g to 2000g precision", "Auto-start timer", "USB-C rechargeable lithium battery"],
-    "benefits": "Ensures precise coffee-to-water brew ratios.",
-    "compatibility": "Fits under all espresso machine portafilters"
+    "brand": "PAWLY",
+    "description": "A double feeding station that keeps food and water together in a dedicated spot.",
+    "features": [
+      "Two-bowl setup",
+      "Organized feeding area",
+      "Everyday feeding use"
+    ],
+    "benefits": [
+      "Keeps food and water together",
+      "Creates an organized feeding area",
+      "Two bowls support separate servings"
+    ],
+    "compatibility": "Cats and dogs; check bowl size and stand height"
   },
   {
     "id": 115,
     "imagesSrc": [
-      "images/generated-images/equipment/115-lo-fi-cyber-brew-electric-flat-burr-grinder-main.png",
-      "images/generated-images/equipment/115-lo-fi-cyber-brew-electric-flat-burr-grinder-side.png",
-      "images/generated-images/equipment/115-lo-fi-cyber-brew-electric-flat-burr-grinder-back.png"
+      "images/generated-images/equipment/115-AdjustableElevatedFeederMain.jpg",
+      "images/generated-images/equipment/115-AdjustableElevatedFeederSide.jpg",
+      "images/generated-images/equipment/115-AdjustableElevatedFeederBack.jpg"
     ],
-    "name": "Lo-Fi Cyber-Brew Electric Flat Burr Grinder",
-    "category": "Grinders & Scales",
-    "price": 299.00,
+    "name": "Adjustable Elevated Feeder",
+    "category": "Feeding Bowls",
+    "price": 299.0,
     "rating": 4.9,
-    "brand": "Fellow Ode x Bean Boutique",
-    "description": "High-performance electric grinder fitted with 64mm professional-grade flat burrs and auto-stop technology.",
-    "features": ["64mm stainless flat burrs", "PID controlled motor", "Single-dose load hopper"],
-    "benefits": "Commercial particle consistency optimized for filter coffee.",
-    "compatibility": "Pour-over, Drip, Cold Brew, French Press"
+    "brand": "PAWLY",
+    "description": "An adjustable raised feeder that lets you set the bowl height to suit your pet.",
+    "features": [
+      "Adjustable height",
+      "Elevated feeding position",
+      "Reusable feeding station"
+    ],
+    "benefits": [
+      "Adjustable height suits different feeding setups",
+      "Raises bowls off the floor",
+      "Helps create a comfortable feeding position"
+    ],
+    "compatibility": "Cats and dogs; adjust to a comfortable height and suitable bowl size"
   },
   {
     "id": 116,
     "imagesSrc": [
-      "images/generated-images/equipment/116-analog-metal-dose-cup-and-funnel-main.png",
-      "images/generated-images/equipment/116-analog-metal-dose-cup-and-funnel-side.png",
-      "images/generated-images/equipment/116-analog-metal-dose-cup-and-funnel-back.png"
+     "images/generated-images/equipment/116-DoubleCeramicBowlSetMain.jpg",
+      "images/generated-images/equipment/116-DoubleCeramicBowlSetSide.jpg",
+      "images/generated-images/equipment/116-DoubleCeramicBowlSetBack.jpg"
     ],
-    "name": "Analog Metal Dose Cup & Funnel",
-    "category": "Grinders & Scales",
-    "price": 18.00,
+     "name": "Double Ceramic Bowl Set",
+    "category": "Feeding Bowls",
+    "price": 18.0,
     "rating": 4.5,
-    "brand": "Bean Boutique",
-    "description": "Anodized aluminum dosing cup designed to transfer ground coffee from grinder to filter cone without mess.",
-    "features": ["Anti-static coating", "58mm portafilter lip", "100g capacity"],
-    "benefits": "Keeps your brew counter clean and reduces lost coffee dust.",
-    "compatibility": "Fits standard 58mm setups and hand grinders"
+    "brand": "PAWLY",
+    "description": "A matching double ceramic bowl set for serving food and water in one neat station.",
+    "features": [
+      "Two ceramic bowls",
+      "Natural-style raised stand",
+      "Smooth surfaces and easy cleaning"
+    ],
+    "benefits": [
+      "Matching bowls for food and water",
+      "Smooth ceramic surfaces",
+      "Coordinated feeding setup"
+    ],
+    "compatibility": "Cats and dogs; check bowl capacity and stand stability"
   },
   {
     "id": 117,
     "imagesSrc": [
-      "images/generated-images/equipment/117-electric-burr-coffee-grinder-daily-driver-main.png",
-      "images/generated-images/equipment/117-electric-burr-coffee-grinder-daily-driver-side.png",
-      "images/generated-images/equipment/117-electric-burr-coffee-grinder-daily-driver-back.png"
+     "images/generated-images/equipment/117-CatElevatedFeedingBowlMain.jpg",
+      "images/generated-images/equipment/117-CatElevatedFeedingBowlSide.jpg",
+      "images/generated-images/equipment/117-CatElevatedFeedingBowlBack.jpg"
     ],
-    "name": "Electric Burr Coffee Grinder (Daily Driver)",
-    "category": "Grinders & Scales",
-    "price": 139.00,
+    "name": "Cat Elevated Feeding Bowl",
+    "category": "Feeding Bowls",
+    "price": 139.0,
     "rating": 4.7,
-    "brand": "Baratza Encore",
-    "description": "The industry standard home grinder with 40 distinct speed settings driven by durable alloy steel burrs.",
-    "features": ["40 grind settings", "High-torque DC motor", "8oz bean hopper"],
-    "benefits": "Reliable daily consistency with low maintenance requirements.",
-    "compatibility": "Manual brewing to auto-drip"
+    "brand": "PAWLY",
+    "description": "An elevated feeding bowl designed for a comfortable, dedicated cat feeding space.",
+    "features": [
+      "Elevated feeding design",
+      "Cat-friendly bowl shape",
+      "Easy daily cleaning"
+    ],
+    "benefits": [
+      "Creates a dedicated elevated cat feeding space",
+      "Raises the bowl from floor level",
+      "Designed for everyday cat meals"
+    ],
+    "compatibility": "Cats; check bowl height and capacity"
   },
   {
     "id": 118,
     "imagesSrc": [
-      "images/generated-images/equipment/118-pocket-cyber-nano-scale-main.png",
-      "images/generated-images/equipment/118-pocket-cyber-nano-scale-side.png",
-      "images/generated-images/equipment/118-pocket-cyber-nano-scale-back.png"
+      "images/generated-images/equipment/118-DogElevatedFeedingBowlMain.jpg",
+      "images/generated-images/equipment/118-DogElevatedFeedingBowlSide.jpg",
+      "images/generated-images/equipment/118-DogElevatedFeedingBowlBack.jpg"
     ],
-    "name": "Pocket Cyber Nano Scale",
-    "category": "Grinders & Scales",
-    "price": 34.00,
+     "name": "Dog Elevated Feeding Bowl",
+    "category": "Feeding Bowls",
+    "price": 34.0,
     "rating": 4.6,
-    "brand": "Bean Boutique",
-    "description": "Ultra-compact travel scale with high-contrast glowing cyan screen and silicone heat insulator mat.",
-    "features": ["Ultra-thin profile", "High-speed response sensor", "Silicone thermal mat"],
-    "benefits": "Lightweight companion for brewing on travel trips.",
-    "compatibility": "AeroPress, V60, Flair Espresso"
+    "brand": "PAWLY",
+    "description": "An elevated double-bowl station for serving your dog's food and water.",
+    "features": [
+      "Elevated feeding design",
+      "Removable stainless steel bowls",
+      "Stable non-slip base"
+    ],
+    "benefits": [
+      "Creates a raised feeding position for dogs",
+      "Keeps food or water in a dedicated bowl",
+      "Useful for an organized feeding area"
+    ],
+    "compatibility": "Dogs; select a height and capacity suitable for your dog"
   },
   {
     "id": 119,
     "imagesSrc": [
-      "images/generated-images/equipment/119-cyber-gooseneck-smart-temperature-kettle-main.png",
-      "images/generated-images/equipment/119-cyber-gooseneck-smart-temperature-kettle-side.png",
-      "images/generated-images/equipment/119-cyber-gooseneck-smart-temperature-kettle-back.png"
+      "images/generated-images/equipment/119-SiliconeLickMatMain.jpg",
+      "images/generated-images/equipment/119-SiliconeLickMatSide.jpg",
+      "images/generated-images/equipment/119-SiliconeLickMatBack.jpg"
     ],
-    "name": "Cyber-Gooseneck Smart Temperature Kettle",
-    "category": "Milk Frothers & Kettles",
-    "price": 149.00,
+     "name": "Silicone Lick Mat",
+    "category": "Enrichment",
+    "price": 149.0,
     "rating": 4.9,
-    "brand": "Fellow Stagg EKG x Cyber",
-    "description": "Variable electric gooseneck kettle featuring degree-accurate temperature control and a built-in brew stopwatch.",
-    "features": ["Variable temp control (135°F to 212°F)", "0.9L capacity", "Counterbalanced handle"],
-    "benefits": "Precision flow-rate pouring preventing over-extraction.",
-    "compatibility": "Standard 110V/220V electrical outlets"
+    "brand": "PAWLY",
+    "description": "A textured lick mat for spreading pet-safe foods and providing an engaging feeding activity.",
+    "features": [
+      "Multi-texture licking surface",
+      "Reusable and flexible",
+      "Enrichment activity"
+    ],
+    "benefits": [
+      "Provides an engaging licking activity",
+      "Textured surface holds spreadable pet-safe foods",
+      "Reusable enrichment accessory"
+    ],
+    "compatibility": "Dogs and cats; supervise use and select pet-safe foods"
   },
   {
     "id": 120,
     "imagesSrc": [
-      "images/generated-images/equipment/120-neon-wand-micro-foam-milk-frother-main.png",
-      "images/generated-images/equipment/120-neon-wand-micro-foam-milk-frother-side.png",
-      "images/generated-images/equipment/120-neon-wand-micro-foam-milk-frother-back.png"
+      "images/generated-images/equipment/120-PetFoodPuzzleFeederMain.jpg",
+      "images/generated-images/equipment/120-PetFoodPuzzleFeederSide.jpg",
+      "images/generated-images/equipment/120-PetFoodPuzzleFeederBack.jpg"
     ],
-    "name": "Neon Wand Micro-Foam Milk Frother",
-    "category": "Milk Frothers & Kettles",
-    "price": 22.00,
+     "name": "Pet Food Puzzle Feeder",
+    "category": "Enrichment",
+    "price": 22.0,
     "rating": 4.7,
-    "brand": "Subminimal NanoFoamer",
-    "description": "Handheld battery-operated micro-foam maker capable of creating silky latte art foam in 20 seconds.",
-    "features": ["Fine & Superfine nano-screens", "Waterproof design", "High-torque motor"],
-    "benefits": "Creates real cafe micro-foam without an expensive steam wand.",
-    "compatibility": "Warm Dairy, Oat, and Almond milks"
+    "brand": "PAWLY",
+    "description": "An interactive puzzle feeder that turns snack time into an engaging activity.",
+    "features": [
+      "Interactive puzzle design",
+      "Encourages problem-solving",
+      "For kibble or treats"
+    ],
+    "benefits": [
+      "Turns mealtime into a problem-solving activity",
+      "Encourages interactive feeding",
+      "Can be used with kibble or treats"
+    ],
+    "compatibility": "Cats and dogs suited to the puzzle's size and difficulty"
   },
   {
     "id": 121,
     "imagesSrc": [
-      "images/generated-images/equipment/121-smoky-plum-stainless-latte-pitcher-450ml-main.png",
-      "images/generated-images/equipment/121-smoky-plum-stainless-latte-pitcher-450ml-side.png",
-      "images/generated-images/equipment/121-smoky-plum-stainless-latte-pitcher-450ml-back.png"
+      "images/generated-images/equipment/121-AutomaticPetFeederWithTimerMain.jpg",
+      "images/generated-images/equipment/121-AutomaticPetFeederWithTimerSide.jpg",
+      "images/generated-images/equipment/121-AutomaticPetFeederWithTimerBack.jpg"
     ],
-    "name": "Smoky Plum Stainless Latte Pitcher (450ml)",
-    "category": "Milk Frothers & Kettles",
-    "price": 25.00,
+     "name": "Automatic Pet Feeder with Timer",
+    "category": "Automatic Feeders",
+    "price": 25.0,
     "rating": 4.8,
-    "brand": "Bean Boutique",
-    "description": "Professional barista steaming pitcher with a laser-welded sharp spout customized for crisp latte art pour lines.",
-    "features": ["304 Stainless steel", "Sharp latte art spout", "Internal volume markings"],
-    "benefits": "Offers smooth fluid control for etching tulip and rosetta patterns.",
-    "compatibility": "Espresso steam wands & hand frothers"
+    "brand": "PAWLY",
+    "description": "An automatic feeder with timer functionality to help organize your pet's meal schedule.",
+    "features": [
+      "Timer-based scheduled feeding",
+      "Programmable meal portions",
+      "Removable food tray"
+    ],
+    "benefits": [
+      "Helps organize meal times",
+      "Dispenses portions on a programmed schedule",
+      "Convenient routine feeding support"
+    ],
+    "compatibility": "Cats and dogs compatible with feeder capacity and settings"
   },
   {
     "id": 122,
     "imagesSrc": [
-      "images/generated-images/equipment/122-automatic-hot-and-cold-induction-milk-frother-main.png",
-      "images/generated-images/equipment/122-automatic-hot-and-cold-induction-milk-frother-side.png",
-      "images/generated-images/equipment/122-automatic-hot-and-cold-induction-milk-frother-back.png"
+      "images/generated-images/equipment/122-SmartWifiPetFeederMain.jpg",
+      "images/generated-images/equipment/122-SmartWifiPetFeederSide.jpg",
+      "images/generated-images/equipment/122-SmartWifiPetFeederBack.jpg"
     ],
-    "name": "Automatic Hot & Cold Induction Milk Frother",
-    "category": "Milk Frothers & Kettles",
-    "price": 68.00,
+    "name": "Smart Wi-Fi Pet Feeder",
+    "category": "Automatic Feeders",
+    "price": 68.0,
     "rating": 4.6,
-    "brand": "Miroco",
-    "description": "One-touch electric induction frother that warms and whips milk for cappuccinos, cold foam, and hot chocolate.",
-    "features": ["4 foam temperature settings", "Non-stick interior", "Auto shut-off sensor"],
-    "benefits": "Hands-free velvety milk froth at the push of a button.",
-    "compatibility": "All milk varieties including plant-based milks"
+    "brand": "PAWLY",
+    "description": "A smart feeder designed to help manage your pet's feeding routine through connected controls.",
+    "features": [
+      "Wi-Fi app connectivity",
+      "Remote feeding controls",
+      "Automatic food dispensing"
+    ],
+    "benefits": [
+      "Supports connected feeding controls",
+      "Helps manage feeding routines remotely when supported",
+      "Convenient scheduled food dispensing"
+    ],
+    "compatibility": "Cats and dogs compatible with feeder capacity and app requirements"
   },
   {
     "id": 123,
     "imagesSrc": [
-      "images/generated-images/equipment/123-analog-stovetop-gooseneck-drip-kettle-main.png",
-      "images/generated-images/equipment/123-analog-stovetop-gooseneck-drip-kettle-side.png",
-      "images/generated-images/equipment/123-analog-stovetop-gooseneck-drip-kettle-back.png"
+      "images/generated-images/equipment/123-StainlessSteelSingleBowlMain.jpg",
+      "images/generated-images/equipment/123-StainlessSteelSingleBowlSide.jpg",
+      "images/generated-images/equipment/123-StainlessSteelSingleBowlBack.jpg"
     ],
-    "name": "Analog Stovetop Gooseneck Drip Kettle",
-    "category": "Milk Frothers & Kettles",
-    "price": 35.00,
+     "name": "Stainless Steel Single Bowl",
+    "category": "Feeding Bowls",
+    "price": 35.0,
     "rating": 4.5,
-    "brand": "Hario Buono",
-    "description": "Classic Japanese stainless steel gooseneck kettle featuring built-in lid thermometer slot for pour-over control.",
-    "features": ["1.2L total capacity", "Precision gooseneck spout", "Ergonomic easy-grip handle"],
-    "benefits": "Offers smooth, steady water flow without electrical cords.",
-    "compatibility": "Gas, Induction, Electric hobs"
+    "brand": "PAWLY",
+    "description": "A simple rust-resistant stainless steel bowl for everyday feeding and hydration.",
+    "features": [
+      "SUS304 stainless steel",
+      "Rust-resistant and durable",
+      "Non-slip base; easy to clean"
+    ],
+    "benefits": [
+      "Durable everyday bowl",
+      "Suitable for food or water",
+      "Easy to clean after use"
+    ],
+    "compatibility": "Cats and dogs; choose a suitable capacity"
   },
   {
     "id": 124,
     "imagesSrc": [
-      "images/generated-images/equipment/124-precision-thermo-probe-milk-gauge-main.png",
-      "images/generated-images/equipment/124-precision-thermo-probe-milk-gauge-side.png",
-      "images/generated-images/equipment/124-precision-thermo-probe-milk-gauge-back.png"
+     "images/generated-images/equipment/124-DoubleStainlessSteelBowlMain.jpg",
+      "images/generated-images/equipment/124-DoubleStainlessSteelBowlSide.jpg",
+      "images/generated-images/equipment/124-DoubleStainlessSteelBowlBack.jpg"
     ],
-    "name": "Precision Thermo-Probe Milk Gauge",
-    "category": "Milk Frothers & Kettles",
-    "price": 14.00,
+     "name": "Double Stainless Steel Bowl Set",
+    "category": "Feeding Bowls",
+    "price": 14.0,
     "rating": 4.4,
-    "brand": "Bean Boutique",
-    "description": "Clip-on stainless steel analog dial thermometer marked with optimal milk steaming color zones.",
-    "features": ["Pitcher rim clip", "Quick-read dial needle", "Fahrenheit & Celsius scales"],
-    "benefits": "Prevents milk scalding and scorched foam temperatures.",
-    "compatibility": "Attaches to all standard milk pitchers"
+    "brand": "PAWLY",
+    "description": "A practical double-bowl set for keeping your pet's food and water in one place.",
+    "features": [
+      "Two stainless steel bowls",
+      "Durable food-grade material",
+      "Non-slip base"
+    ],
+    "benefits": [
+      "Keeps food and water in separate bowls",
+      "Durable stainless steel construction",
+      "Convenient double-bowl setup"
+    ],
+    "compatibility": "Cats and dogs; choose a suitable bowl size"
   },
   {
     "id": 125,
     "imagesSrc": [
-      "images/generated-images/equipment/125-lo-fi-neon-glow-ceramic-mug-350ml-main.png",
-      "images/generated-images/equipment/125-lo-fi-neon-glow-ceramic-mug-350ml-side.png",
-      "images/generated-images/equipment/125-lo-fi-neon-glow-ceramic-mug-350ml-back.png"
+      "images/generated-images/equipment/125SiliconeFoldableTravelBowlMain.jpg",
+      "images/generated-images/equipment/125SiliconeFoldableTravelBowlSide.jpg",
+      "images/generated-images/equipment/125SiliconeFoldableTravelBowlBack.jpg"
     ],
-    "name": "Lo-Fi Neon Glow Ceramic Mug (350ml)",
-    "category": "Mugs & Cups",
-    "price": 22.00,
+    "name": "Silicone Foldable Travel Bowl",
+    "category": "Travel Accessories",
+    "price": 22.0,
     "rating": 4.9,
-    "brand": "Bean Boutique Originals",
-    "description": "Hand-dipped heavy ceramic mug with a dark plum base glaze and glowing neon cyan rim gradient.",
-    "features": ["350ml (12oz) capacity", "Dishwasher & Microwave safe", "Heavy thermal mass"],
-    "benefits": "Keeps your morning brew hot while looking stunning on your desk.",
-    "compatibility": "Hot & Cold beverages"
+    "brand": "PAWLY",
+    "description": "A lightweight foldable bowl that packs easily for walks and trips.",
+    "features": [
+      "Foldable space-saving design",
+      "Lightweight and portable",
+      "Carabiner clip"
+    ],
+    "benefits": [
+      "Folds for compact carrying",
+      "Lightweight for outings",
+      "Suitable for food or water"
+    ],
+    "compatibility": "Cats and dogs during walks and travel"
   },
   {
     "id": 126,
     "imagesSrc": [
-      "images/generated-images/equipment/126-cyber-thermal-double-wall-glass-tumbler-400ml-main.png",
-      "images/generated-images/equipment/126-cyber-thermal-double-wall-glass-tumbler-400ml-side.png",
-      "images/generated-images/equipment/126-cyber-thermal-double-wall-glass-tumbler-400ml-back.png"
+      "images/generated-images/equipment/126-TravelDoubleBowlSetMain.jpg",
+      "images/generated-images/equipment/126-TravelDoubleBowlSetSide.jpg",
+      "images/generated-images/equipment/126-TravelDoubleBowlSetBack.jpg"
     ],
-    "name": "Cyber-Thermal Double-Wall Glass Tumbler (400ml)",
-    "category": "Mugs & Cups",
-    "price": 26.00,
+     "name": "Travel Double Bowl Set",
+    "category": "Travel Accessories",
+    "price": 26.0,
     "rating": 4.8,
-    "brand": "Bean Boutique",
-    "description": "Insulated double-wall borosilicate glass cup that creates a visual effect of coffee floating in mid-air.",
-    "features": ["Double-wall thermal insulation", "Sweat-proof exterior", "400ml volume"],
-    "benefits": "Prevents outer condensation; exterior stays cool to touch.",
-    "compatibility": "Cold brew, Iced Lattes, Hot Americanos"
+    "brand": "PAWLY",
+    "description": "A portable double-bowl set for feeding and watering pets away from home.",
+    "features": [
+      "Two-bowl travel setup",
+      "Foldable and portable",
+      "Convenient for outings"
+    ],
+    "benefits": [
+      "Offers separate food and water bowls on trips",
+      "Portable feeding solution",
+      "Convenient for outdoor outings"
+    ],
+    "compatibility": "Cats and dogs on trips; check bowl capacity"
   },
   {
     "id": 127,
     "imagesSrc": [
-      "images/generated-images/equipment/127-rainy-night-matte-espresso-demitasse-cup-80ml-main.png",
-      "images/generated-images/equipment/127-rainy-night-matte-espresso-demitasse-cup-80ml-side.png",
-      "images/generated-images/equipment/127-rainy-night-matte-espresso-demitasse-cup-80ml-back.png"
+      "images/generated-images/equipment/127-PetWaterBottleWithBowlMain.jpg",
+      "images/generated-images/equipment/127-PetWaterBottleWithBowlSide.jpg",
+      "images/generated-images/equipment/127-PetWaterBottleWithBowlBack.jpg"
     ],
-    "name": "Rainy Night Matte Espresso Demitasse Cup (80ml)",
-    "category": "Mugs & Cups",
-    "price": 16.00,
+    "name": "Pet Water Bottle with Bowl",
+    "category": "Travel Accessories",
+    "price": 16.0,
     "rating": 4.7,
-    "brand": "Bean Boutique",
-    "description": "Thick-walled porcelain espresso cup designed with a curved interior bottom to preserve espresso crema.",
-    "features": ["80ml (2.7oz) capacity", "Matching saucer plate included", "Egg-shaped interior design"],
-    "benefits": "Locks in crema and espresso shot temperature.",
-    "compatibility": "Single & Double espresso shots"
+    "brand": "PAWLY",
+    "description": "A travel water bottle with an attached bowl for offering water while out with your pet.",
+    "features": [
+      "One-press water release",
+      "Leak-proof lock",
+      "Portable hydration"
+    ],
+    "benefits": [
+      "Combines water storage and a drinking bowl",
+      "Convenient hydration during walks",
+      "Portable design for outings"
+    ],
+    "compatibility": "Dogs and cats during walks and outings"
   },
   {
     "id": 128,
     "imagesSrc": [
-      "images/generated-images/equipment/128-synthwave-travel-vacuum-flask-500ml-main.png",
-      "images/generated-images/equipment/128-synthwave-travel-vacuum-flask-500ml-side.png",
-      "images/generated-images/equipment/128-synthwave-travel-vacuum-flask-500ml-back.png"
+      "images/generated-images/equipment/128-PetFoodStorageContainerMain.jpg",
+      "images/generated-images/equipment/128-PetFoodStorageContainerSide.jpg",
+      "images/generated-images/equipment/128-PetFoodStorageContainerBack.jpg"
     ],
-    "name": "Synthwave Travel Vacuum Flask (500ml)",
-    "category": "Mugs & Cups",
-    "price": 32.00,
+     "name": "Pet Food Storage Container",
+    "category": "Food Storage",
+    "price": 32.0,
     "rating": 4.9,
-    "brand": "Fellow Carter x Bean Boutique",
-    "description": "Insulated travel mug with a thin lip rim and interior ceramic coating so your coffee tastes 100% pure.",
-    "features": ["12-hr hot / 24-hr cold insulation", "True Taste ceramic interior", "Leak-proof twist lid"],
-    "benefits": "Zero metallic taste transfer; fits under most pour-over drippers.",
-    "compatibility": "On-the-go travel and car cup holders"
+    "brand": "PAWLY",
+    "description": "An airtight container that helps keep dry pet food fresh, dry, and organized.",
+    "features": [
+      "Airtight moisture-resistant seal",
+      "Secure lock clips",
+      "Measuring scoop included"
+    ],
+    "benefits": [
+      "Keeps dry food organized between meals",
+      "Reusable food storage",
+      "Helps keep the feeding area tidy"
+    ],
+    "compatibility": "For storing compatible dry pet food"
   },
   {
     "id": 129,
     "imagesSrc": [
-      "images/generated-images/equipment/129-aesthetic-cappuccino-cup-and-saucer-set-200ml-main.png",
-      "images/generated-images/equipment/129-aesthetic-cappuccino-cup-and-saucer-set-200ml-side.png",
-      "images/generated-images/equipment/129-aesthetic-cappuccino-cup-and-saucer-set-200ml-back.png"
+      "images/generated-images/equipment/129-PortablePetFoodContainerMain.jpg",
+      "images/generated-images/equipment/129-PortablePetFoodContainerSide.jpg",
+      "images/generated-images/equipment/129-PortablePetFoodContainerBack.jpg"
     ],
-    "name": "Aesthetic Cappuccino Cup & Saucer Set (200ml)",
-    "category": "Mugs & Cups",
-    "price": 24.00,
+    "name": "Portable Pet Food Container",
+    "category": "Travel Accessories",
+    "price": 24.0,
     "rating": 4.8,
-    "brand": "Loveramics x Cyber",
-    "description": "Commercial-grade porcelain cappuccino cup used by world barista champions, finished in dark matte plum.",
-    "features": ["200ml (6.7oz) volume", "High-density porcelain", "Rounded bowl base"],
-    "benefits": "Ideal internal curvature for pouring smooth latte art.",
-    "compatibility": "Cappuccinos, Flat Whites, Cortados"
+    "brand": "PAWLY",
+    "description": "A portable two-tier container for carrying your pet's food or treats on the go.",
+    "features": [
+      "Two-tier compartments",
+      "Portable carry handle",
+      "Secure airtight seal"
+    ],
+    "benefits": [
+      "Makes food or treats easy to carry",
+      "Useful for walks and travel",
+      "Reusable portable storage"
+    ],
+    "compatibility": "Cats and dogs during travel or outings"
   },
   {
     "id": 130,
     "imagesSrc": [
-      "images/generated-images/equipment/130-minimalist-glass-cortado-tumbler-150ml-main.png",
-      "images/generated-images/equipment/130-minimalist-glass-cortado-tumbler-150ml-side.png",
-      "images/generated-images/equipment/130-minimalist-glass-cortado-tumbler-150ml-back.png"
+     "images/generated-images/equipment/130-PetFoodMeasuringCupMain.jpg",
+      "images/generated-images/equipment/130-PetFoodMeasuringCupSide.jpg",
+      "images/generated-images/equipment/130-PetFoodMeasuringCupBack.jpg"
     ],
-    "name": "Minimalist Glass Cortado Tumbler (150ml)",
-    "category": "Mugs & Cups",
-    "price": 14.50,
+     "name": "Pet Food Measuring Cup",
+    "category": "Feeding Accessories",
+    "price": 14.5,
     "rating": 4.6,
-    "brand": "NotNeutral Picasso",
-    "description": "Heavy-faceted glass tumbler designed specifically for equal parts espresso and textured milk.",
-    "features": ["150ml (5oz) volume", "Faceted exterior grip", "Heavy glass base"],
-    "benefits": "Sturdy feel with clear visual layers of coffee and milk.",
-    "compatibility": "Cortados, Macchiatos, Whiskey/Coffee cocktails"
+    "brand": "PAWLY",
+    "description": "A measuring cup with clear markings to help serve consistent portions of your pet's food.",
+    "features": [
+      "250 mL capacity",
+      "Clear measurement marks",
+      "Comfortable handle"
+    ],
+    "benefits": [
+      "Helps measure consistent food portions",
+      "Clear portioning for daily meals",
+      "Easy to use and clean"
+    ],
+    "compatibility": "For portioning dry pet food"
   },
   {
     "id": 131,
     "imagesSrc": [
-      "images/generated-images/equipment/131-cyber-brew-stainless-travel-tumbler-with-straw-main.png",
-      "images/generated-images/equipment/131-cyber-brew-stainless-travel-tumbler-with-straw-side.png",
-      "images/generated-images/equipment/131-cyber-brew-stainless-travel-tumbler-with-straw-back.png"
+      "images/generated-images/equipment/131-NonSlipFeedingMatMain.jpg",
+      "images/generated-images/equipment/131-NonSlipFeedingMatSide.jpg",
+      "images/generated-images/equipment/131-NonSlipFeedingMatBack.jpg"
     ],
-    "name": "Cyber-Brew Stainless Travel Tumbler with Straw",
-    "category": "Mugs & Cups",
-    "price": 28.50,
+    "name": "Non-Slip Feeding Mat",
+    "category": "Feeding Mats",
+    "price": 28.5,
     "rating": 4.7,
-    "brand": "Klean Kanteen",
-    "description": "Vacuum-insulated cold brew travel cup with splash-proof silicone lid and reusable stainless straw.",
-    "features": ["592ml (20oz) capacity", "Climate Lock double-wall", "Silicone tip straw"],
-    "benefits": "Keeps cold brew ice-cold for up to 30 hours during summer.",
-    "compatibility": "Iced coffee, Cold brew, Smoothies"
+    "brand": "PAWLY",
+    "description": "A waterproof non-slip mat that helps keep bowls in place and protect the feeding area.",
+    "features": [
+      "Non-slip grip",
+      "Raised spill-catching edge",
+      "Waterproof and easy to clean"
+    ],
+    "benefits": [
+      "Helps keep bowls from sliding",
+      "Protects the feeding area",
+      "Catches spills around bowls"
+    ],
+    "compatibility": "Cats and dogs; use beneath food and water bowls"
   },
   {
     "id": 132,
     "imagesSrc": [
-      "images/generated-images/equipment/132-vintage-speckled-enamel-camp-mug-400ml-main.png",
-      "images/generated-images/equipment/132-vintage-speckled-enamel-camp-mug-400ml-side.png",
-      "images/generated-images/equipment/132-vintage-speckled-enamel-camp-mug-400ml-back.png"
+      "images/generated-images/equipment/132-DoubleBowlFeedingMatMain.jpg",
+      "images/generated-images/equipment/132-DoubleBowlFeedingMatSide.jpg",
+      "images/generated-images/equipment/132-DoubleBowlFeedingMatBack.jpg"
     ],
-    "name": "Vintage Speckled Enamel Camp Mug (400ml)",
-    "category": "Mugs & Cups",
-    "price": 18.00,
+     "name": "Double Bowl Feeding Mat",
+    "category": "Feeding Mats",
+    "price": 18.0,
     "rating": 4.5,
-    "brand": "Bean Boutique",
-    "description": "Rustic steel mug with a durable enamel glaze, featuring the Lo-Fi Cyber-Brew retro neon logo print.",
-    "features": ["Steel core construction", "Shatterproof enamel coating", "400ml capacity"],
-    "benefits": "Indestructible cup ideal for outdoor camping and home office use.",
-    "compatibility": "Campfire, Stove warming, Hot drinks"
+    "brand": "PAWLY",
+    "description": "A feeding mat sized for a double-bowl setup to help keep the area tidy.",
+    "features": [
+      "Designed for two bowls",
+      "Raised edges help catch spills",
+      "Non-slip and easy to clean"
+    ],
+    "benefits": [
+      "Provides a place for two bowls",
+      "Helps catch food and water spills",
+      "Keeps the feeding area tidy"
+    ],
+    "compatibility": "Cats and dogs using a two-bowl setup"
   },
   {
     "id": 133,
     "imagesSrc": [
-      "images/generated-images/equipment/133-organic-bamboo-fiber-eco-to-go-cup-main.png",
-      "images/generated-images/equipment/133-organic-bamboo-fiber-eco-to-go-cup-side.png",
-      "images/generated-images/equipment/133-organic-bamboo-fiber-eco-to-go-cup-back.png"
+      "images/generated-images/equipment/133-AutomaticPetWaterFountainMain.jpg",
+      "images/generated-images/equipment/133-AutomaticPetWaterFountainSide.jpg",
+      "images/generated-images/equipment/133-AutomaticPetWaterFountainBack.jpg"
     ],
-    "name": "Organic Bamboo Fiber Eco To-Go Cup",
-    "category": "Mugs & Cups",
-    "price": 15.00,
+    "name": "Automatic Pet Water Fountain",
+    "category": "Water",
+    "price": 15.0,
     "rating": 4.4,
-    "brand": "Ecoffee Cup",
-    "description": "Eco-friendly reusable travel cup made from natural bamboo fiber with a non-drip silicone lid.",
-    "features": ["BPA & Phthalate free", "Biodegradable base", "Silicone sleeve grip"],
-    "benefits": "Lightweight, environmentally friendly alternative to disposable cups.",
-    "compatibility": "Standard takeaway drinks (350ml)"
+    "brand": "PAWLY",
+    "description": "An automatic fountain that circulates and filters water for a convenient drinking station.",
+    "features": [
+      "2.0 L water capacity",
+      "Multi-layer filtration",
+      "Quiet pump and water-level window"
+    ],
+    "benefits": [
+      "Circulates water for a convenient drinking station",
+      "Supports everyday hydration access",
+      "Reservoir provides a dedicated water supply"
+    ],
+    "compatibility": "Cats and dogs; check reservoir capacity"
   },
   {
     "id": 134,
     "imagesSrc": [
-      "images/generated-images/equipment/134-espresso-machine-descaling-and-cleaner-tabs-main.png",
-      "images/generated-images/equipment/134-espresso-machine-descaling-and-cleaner-tabs-side.png",
-      "images/generated-images/equipment/134-espresso-machine-descaling-and-cleaner-tabs-back.png"
+      "images/generated-images/equipment/134-GravityWaterDispenserMain.jpg",
+      "images/generated-images/equipment/134-GravityWaterDispenserSide.jpg",
+      "images/generated-images/equipment/134-GravityWaterDispenserBack.jpg"
     ],
-    "name": "Espresso Machine Descaling & Cleaner Tabs",
-    "category": "Cleaning & Maintenance",
-    "price": 16.00,
+    "name": "Gravity Water Dispenser",
+    "category": "Water",
+    "price": 16.0,
     "rating": 4.8,
-    "brand": "Urnex Cafiza",
-    "description": "Professional espresso backflush powder tablets that remove rancid coffee oils and built-up residue.",
-    "features": ["Concentrated formula", "Eliminates mineral buildup", "100g tub (32 washes)"],
-    "benefits": "Restores taste quality and extends the lifespan of coffee machinery.",
-    "compatibility": "Commercial and home espresso machine group heads"
+    "brand": "PAWLY",
+    "description": "A gravity water dispenser that helps keep fresh drinking water available throughout the day.",
+    "features": [
+      "3.8 L large capacity",
+      "Automatic gravity refill",
+      "Transparent reservoir and non-slip base"
+    ],
+    "benefits": [
+      "Automatically replenishes the drinking bowl by gravity",
+      "Convenient refillable water supply",
+      "Helps keep water available"
+    ],
+    "compatibility": "Cats and dogs; select suitable capacity"
   },
   {
     "id": 135,
     "imagesSrc": [
-      "images/generated-images/equipment/135-grinder-burr-cleaning-powder-pellets-main.png",
-      "images/generated-images/equipment/135-grinder-burr-cleaning-powder-pellets-side.png",
-      "images/generated-images/equipment/135-grinder-burr-cleaning-powder-pellets-back.png"
+      "images/generated-images/equipment/135-GravityFoodDispenserMain.jpg",
+      "images/generated-images/equipment/135-GravityFoodDispenserSide.jpg",
+      "images/generated-images/equipment/135-GravityFoodDispenserBack.jpg"
     ],
-    "name": "Grinder Burr Cleaning Powder Pellets",
-    "category": "Cleaning & Maintenance",
-    "price": 19.50,
+      "name": "Gravity Food Dispenser",
+    "category": "Food Storage & Dispensers",
+    "price": 19.5,
     "rating": 4.7,
-    "brand": "Urnex Grindz",
-    "description": "All-natural grain pellets that purge stale coffee residue and odorous oils from grinder burrs without disassembling.",
-    "features": ["100% natural grain blend", "No disassembly needed", "Gluten-free"],
-    "benefits": "Removes old coffee flavor cross-contamination between roasts.",
-    "compatibility": "Standalone electric & manual burr grinders"
+    "brand": "PAWLY",
+    "description": "A gravity-fed dispenser that releases dry food into the bowl as your pet eats.",
+    "features": [
+      "3.8 L large capacity",
+      "Gravity-fed food dispensing",
+      "Transparent reservoir and easy cleaning"
+    ],
+    "benefits": [
+      "Feeds dry kibble into the bowl by gravity",
+      "Refillable food storage",
+      "Convenient access to dry food"
+    ],
+    "compatibility": "Cats and dogs; for compatible dry food"
   },
   {
     "id": 136,
     "imagesSrc": [
-      "images/generated-images/equipment/136-microfiber-barista-counter-towel-set-3-pack-main.png",
-      "images/generated-images/equipment/136-microfiber-barista-counter-towel-set-3-pack-side.png",
-      "images/generated-images/equipment/136-microfiber-barista-counter-towel-set-3-pack-back.png"
+       "images/generated-images/equipment/136-StainlessSteelPetBowlMain.jpg",
+      "images/generated-images/equipment/136-StainlessSteelPetBowlSide.jpg",
+      "images/generated-images/equipment/136-StainlessSteelPetBowlBack.jpg"
     ],
-    "name": "Microfiber Barista Counter Towel Set (3-Pack)",
-    "category": "Cleaning & Maintenance",
-    "price": 15.00,
+    "name": "Stainless Steel Pet Bowl",
+    "category": "Feeding Bowls",
+    "price": 15.0,
     "rating": 4.9,
-    "brand": "Bean Boutique",
-    "description": "Plush ultra-absorbent dark microfiber cloths designed with belt clips to wipe steam wands and portafilters clean.",
-    "features": ["Ultra-soft waffle weave", "Wand clip eyelet included", "Set of 3 towels"],
-    "benefits": "Non-scratching, quick-drying towel set that leaves no lint behind.",
-    "compatibility": "Steam wands, glass carafes, coffee counters"
+    "brand": "PAWLY",
+    "description": "A durable stainless steel pet bowl with a smooth interior and stable non-slip base.",
+    "features": [
+      "SUS304 stainless steel",
+      "Rust-resistant and hygienic",
+      "Non-slip base; easy to clean"
+    ],
+    "benefits": [
+      "Durable everyday feeding",
+      "Smooth surface is easy to wash",
+      "Suitable for serving food or water"
+    ],
+    "compatibility": "Cats and dogs; suitable size depends on pet and portion"
   },
   {
     "id": 137,
     "imagesSrc": [
-      "images/generated-images/equipment/134-espresso-machine-descaling-and-cleaner-tabs-main.png",
-      "images/generated-images/equipment/134-espresso-machine-descaling-and-cleaner-tabs-side.png",
-      "images/generated-images/equipment/134-espresso-machine-descaling-and-cleaner-tabs-back.png"
+      "images/generated-images/equipment/137-DoubleStainlessSteelFeedingBowlMain.jpg",
+      "images/generated-images/equipment/137-DoubleStainlessSteelFeedingBowlSide.jpg",
+      "images/generated-images/equipment/137-DoubleStainlessSteelFeedingBowlBack.jpg"
     ],
-    "name": "Barista Milk Suction & Steam Wand Cleaner",
-    "category": "Cleaning & Maintenance",
-    "price": 17.00,
+    "name": "Double Stainless Steel Feeding Bowl",
+    "category": "Feeding Bowls",
+    "price": 17.0,
     "rating": 4.8,
-    "brand": "Urnex Rinza",
-    "description": "Specialized liquid breakdown solution that breaks down milk protein buildup and mineral deposits in auto-frothers and steam wands.",
-    "features": ["1L concentrated bottle", "Eliminates milk residue", "Dual-use for wands and frothers"],
-    "benefits": "Prevents steam nozzle clogging and maintains milk foam hygiene.",
-    "compatibility": "Steam wands, automatic frothers, milk pitchers"
+    "brand": "PAWLY",
+    "description": "A double stainless steel feeding bowl set that keeps meals and water neatly together.",
+    "features": [
+      "Two SUS304 stainless steel bowls",
+      "BPA-free durable base",
+      "Non-slip and easy to clean"
+    ],
+    "benefits": [
+      "Separate bowls for food and water",
+      "Durable stainless steel construction",
+      "Easy to remove and clean"
+    ],
+    "compatibility": "Cats and dogs; suitable for everyday food and water"
   },
   {
     "id": 138,
     "imagesSrc": [
-      "images/generated-images/equipment/136-microfiber-barista-counter-towel-set-3-pack-main.png",
-      "images/generated-images/equipment/136-microfiber-barista-counter-towel-set-3-pack-side.png",
-      "images/generated-images/equipment/136-microfiber-barista-counter-towel-set-3-pack-back.png"
+     "images/generated-images/equipment/138-SlowFeederBowlMain.jpg",
+      "images/generated-images/equipment/138-SlowFeederBowlSide.jpg",
+      "images/generated-images/equipment/138-SlowFeederBowlBack.jpg"
     ],
-    "name": "Cyber Heavy-Duty Nylon Group Head Brush",
-    "category": "Cleaning & Maintenance",
-    "price": 12.50,
+     "name": "Slow Feeder Bowl",
+    "category": "Feeding Bowls",
+    "price": 12.5,
     "rating": 4.9,
-    "brand": "Bean Boutique",
-    "description": "Ergonomically angled group head cleaning brush with heat-resistant stiff nylon bristles and a built-in water deflector fins.",
-    "features": ["Deflector fins protect hands from hot water", "Durable stiff nylon bristles", "Integrated scoop end"],
-    "benefits": "Safely scrubs grounds out of group head gaskets without scratching metal.",
-    "compatibility": "Fits standard 58mm and 54mm commercial group heads"
+    "brand": "PAWLY",
+    "description": "A maze-style slow feeder bowl designed to encourage slower eating and a more engaging mealtime.",
+    "features": [
+      "Maze design slows eating",
+      "Supports a measured feeding pace",
+      "Non-slip base"
+    ],
+    "benefits": [
+      "Encourages slower-paced eating",
+      "Makes mealtime more engaging",
+      "Helps reduce gulping by adding obstacles"
+    ],
+    "compatibility": "Dogs and cats who benefit from slower-paced meals; choose suitable size"
   },
   {
     "id": 139,
     "imagesSrc": [
-      "images/generated-images/equipment/135-grinder-burr-cleaning-powder-pellets-main.png",
-      "images/generated-images/equipment/135-grinder-burr-cleaning-powder-pellets-side.png",
-      "images/generated-images/equipment/135-grinder-burr-cleaning-powder-pellets-back.png"
+     "images/generated-images/equipment/139-ElevatedTiltedBowlSetMain.jpg",
+      "images/generated-images/equipment/139-ElevatedTiltedBowlSetMain.jpg",
+      "images/generated-images/equipment/139-ElevatedTiltedBowlSetMain.jpg"
     ],
-    "name": "Precision Stainless Steel Duster & Blower",
-    "category": "Cleaning & Maintenance",
-    "price": 11.00,
+    "name": "Elevated Tilted Bowl Set",
+    "category": "Feeding Bowls",
+    "price": 11.0,
     "rating": 4.6,
-    "brand": "Bean Boutique",
-    "description": "High-pressure silicone air bulb squeeze blower with a fine tip to blow out stray chaff and static coffee grounds from grinders.",
-    "features": ["Non-scratching soft tip", "High air volume bulb", "Compact desktop design"],
-    "benefits": "Cleans delicate burrs and scale surfaces without liquid or chemical exposure.",
-    "compatibility": "Manual grinders, electric burrs, digital scales"
-  },
-  {
-    "id": 140,
-    "imagesSrc": [
-      "images/generated-images/equipment/134-espresso-machine-descaling-and-cleaner-tabs-main.png",
-      "images/generated-images/equipment/134-espresso-machine-descaling-and-cleaner-tabs-side.png",
-      "images/generated-images/equipment/134-espresso-machine-descaling-and-cleaner-tabs-back.png"
+    "brand": "PAWLY",
+    "description": "An elevated 15-degree tilted double-bowl set designed to create a convenient feeding space.",
+    "features": [
+      "15° tilted design",
+      "Elevated stand with non-slip feet",
+      "Removable stainless steel bowls"
     ],
-    "name": "Organic Cold Brew & Filter Cleaning Powder",
-    "category": "Cleaning & Maintenance",
-    "price": 18.00,
-    "rating": 4.7,
-    "brand": "Biocaf",
-    "description": "100% biodegradable and phosphate-free soaking powder that lifts stubborn coffee stains from glass carafes and metal mesh filters.",
-    "features": ["100% plant & mineral derived", "Phosphate-free formula", "500g tub"],
-    "benefits": "Restores optical clarity to stained glass carafes and metal mesh filters overnight.",
-    "compatibility": "Glass carafes, stainless steel mesh, French Press plungers"
+    "benefits": [
+      "Raised, angled feeding position",
+      "Separate bowls for food and water",
+      "Creates a convenient feeding station"
+    ],
+    "compatibility": "Cats and dogs; ensure the bowl height and angle suit your pet"
   }
 ]
 
-// ===== Big-category grouping + card status (edit these values to reclassify) =====
-// group:  "brewing" | "grinders-kettles" | "cups" | "care"
-// status: "new" | "hot" | "normal"   (new / hot render a badge on the card)
+// ===== PAWLY Big-category grouping + card status =====
+// group: "feeding-bowls" | "feeding-stations" | "water"
+//      | "travel" | "storage" | "accessories"
+// status: "new" | "hot" | "normal"
+
 const equipmentMeta = {
-   101: { group: "feeding-Bowls",    status: "hot" },
-    102: { group: "feeding-Bowls",    status: "normal" },
-    103: { group: "feeding-Bowls",    status: "new" },
-    104: { group: "feeding-Bowls",    status: "new" },
-    105: { group: "automatic-Feeders",status: "normal" },
+    101: { group: "feeding-stations", status: "hot" },
+    102: { group: "feeding-bowls",    status: "normal" },
+    103: { group: "feeding-bowls",    status: "new" },
+    104: { group: "feeding-bowls",    status: "new" },
+    105: { group: "feeding-stations", status: "normal" },
     106: { group: "water",            status: "normal" },
     107: { group: "water",            status: "hot" },
-    108: { group: "others-accessories",  status: "normal" },
-    109: { group: "travel-accessories", status: "normal" },
-    110: { group: "travel-accessories", status: "hot" },
-    111: { group: "travel-accessories",          status: "normal" },
-    112: { group: "others-accessories", status: "new" },
-    113: { group: "feeding-mats",     status: "hot" },
-    114: { group: "feeding-Bowls",    status: "new" },
-    115: { group: "feeding-Bowls",    status: "hot" },
-    116: { group: "feeding-Bowls",    status: "normal" },
-    117: { group: "feeding-Bowls",    status: "normal" },
-    118: { group: "feeding-Bowls",    status: "new" },
-    119: { group: "others-accessories",       status: "hot" },
-    120: { group: "others-accessories",       status: "normal" },
-    121: { group: "automatic-Feeders",status: "normal" },
-    122: { group: "automatic-Feeders",status: "new" },
-    123: { group: "feeding-Bowls",    status: "normal" },
-    124: { group: "feeding-Bowls",    status: "normal" },
-    125: { group: "travel-accessories",           status: "hot" },
-    126: { group: "travel-accessories",           status: "new" },
-    127: { group: "travel-accessories",           status: "normal" },
-    128: { group: "others-accessories",          status: "hot" },
-    129: { group: "travel-accessories",           status: "normal" },
-    130: { group: "others-accessories",status: "new" },
-    131: { group: "feeding-mats",     status: "normal" },
-    132: { group: "feeding-mats",     status: "normal" },
+    108: { group: "feeding-stations", status: "normal" },
+    109: { group: "travel",           status: "normal" },
+    110: { group: "travel",           status: "hot" },
+    111: { group: "storage",          status: "normal" },
+    112: { group: "storage",          status: "new" },
+    113: { group: "accessories",      status: "hot" },
+    114: { group: "feeding-stations", status: "new" },
+    115: { group: "feeding-stations", status: "hot" },
+    116: { group: "feeding-bowls",    status: "normal" },
+    117: { group: "feeding-bowls",    status: "normal" },
+    118: { group: "feeding-bowls",    status: "new" },
+    119: { group: "accessories",      status: "hot" },
+    120: { group: "accessories",      status: "normal" },
+    121: { group: "feeding-stations", status: "normal" },
+    122: { group: "feeding-stations", status: "new" },
+    123: { group: "feeding-bowls",    status: "normal" },
+    124: { group: "feeding-bowls",    status: "normal" },
+    125: { group: "travel",           status: "hot" },
+    126: { group: "travel",           status: "new" },
+    127: { group: "travel",           status: "normal" },
+    128: { group: "storage",          status: "hot" },
+    129: { group: "travel",           status: "normal" },
+    130: { group: "storage",          status: "new" },
+    131: { group: "accessories",      status: "normal" },
+    132: { group: "accessories",      status: "normal" },
     133: { group: "water",            status: "new" },
     134: { group: "water",            status: "normal" },
-    135: { group: "others-accessories",  status: "normal" },
-    136: { group: "feeding-Bowls",    status: "new" },
-    137: { group: "feeding-Bowls",    status: "new" },
-    138: { group: "feeding-Bowls",    status: "new" },
-    139: { group: "feeding-Bowls",    status: "normal" }
+    135: { group: "feeding-stations", status: "normal" },
+    136: { group: "feeding-bowls",    status: "new" },
+    137: { group: "feeding-bowls",    status: "new" },
+    138: { group: "feeding-bowls",    status: "new" },
+    139: { group: "feeding-bowls",    status: "normal" }
 };
 
-
 equipments.forEach(function (e) {
-    const meta = equipmentMeta[e.id] || { group: "care", status: "normal" };
+    const meta = equipmentMeta[e.id] || {
+        group: "accessories",
+        status: "normal"
+    };
+
     e.group = meta.group;
     e.status = meta.status;
 });
