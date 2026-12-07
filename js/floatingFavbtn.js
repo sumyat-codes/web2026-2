@@ -8,11 +8,11 @@ const closeFavModal = document.getElementById('closeFavModal');
 const favModalList = document.getElementById('favModalList');
 
 // 1. Load favorites array from localStorage
-let favorites = JSON.parse(localStorage.getItem('beanBoutiqueFavorites')) || [];
+let favorites = JSON.parse(localStorage.getItem('pawlyFavorites') || localStorage.getItem('beanBoutiqueFavorites') || '[]');
 
 // Save array to storage and refresh UI elements
 function saveAndSyncFavorites() {
-    localStorage.setItem('beanBoutiqueFavorites', JSON.stringify(favorites));
+    localStorage.setItem('pawlyFavorites', JSON.stringify(favorites));
     updateFavoritesUI();
 }
 
@@ -26,7 +26,7 @@ document.addEventListener('click', (e) => {
     if (!card) return;
 
     const productId = card.dataset.id;
-    const title = card.querySelector('h3') ? card.querySelector('h3').textContent : 'Coffee Item';
+    const title = card.querySelector('h3') ? card.querySelector('h3').textContent : 'PAWLY Item';
     const price = card.querySelector('.price') ? card.querySelector('.price').textContent : '$0.00';
     const imgSrc = card.querySelector('img') ? card.querySelector('img').src : '';
 

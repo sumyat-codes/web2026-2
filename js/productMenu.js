@@ -1,4 +1,4 @@
-// Coffee catalog: render big-category sections, each with a Swiper carousel
+// PAWLY catalog: render product sections, each with a Swiper carousel
 (function () {
     if (typeof products === 'undefined') return;
 

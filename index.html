@@ -1,952 +1,783 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>PAWLY - Home</title>
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
-    <header class="site-header">
-      <a href="index.html" class="brand" accesskey="h">
-        <img src="images/pawlyLogo.jpeg" alt="PAWLY Logo" class="site-logo" />
-        <span>PAWLY</span>
-      </a>
-      <button
-        class="toggler"
-        aria-label="Toggle navigation"
-        aria-expanded="false"
-      >
-        ☰
-      </button>
-      <nav class="navbar">
-        <ul class="nav-links">
-          <li>
-            <a href="index.html" class="active" accesskey="o"
-              >H<u class="access-key">o</u>me</a
-            >
-          </li>
-          <li class="dropdown">
-            <a
-              href="#"
-              class="drop-toggle"
-              aria-haspopup="true"
-              aria-expanded="false"
-              accesskey="s"
-              ><u class="access-key">S</u>hop ▾</a
-            >
-            <ul class="dropdown-menu">
-              <li>
-                <a href="foodtreats.html" accesskey="k"
-                  >FoodAn<u class="access-key">k</u>Treats</a
-                >
-              </li>
-              <li>
-                <a href="feedingequipment.html" accesskey="q"
-                  >FeedingE<u class="access-key">q</u>uipment</a
-                >
-              </li>
-            </ul>
-          </li>
-          <li>
-            <a href="subscription.html" accesskey="u"
-              >S<u class="access-key">u</u>bscription</a
-            >
-          </li>
-          <li>
-            <a href="events.html" accesskey="w"
-              ><u class="access-key">W</u>orkshops &amp; Events</a
-            >
-          </li>
-          <li>
-            <a href="cart.html" accesskey="c"
-              >🛒 <u class="access-key">C</u>art</a
-            >
-          </li>
-          <li>
-            <a href="contact.html" accesskey="n"
-              >Co<u class="access-key">n</u>tact</a
-            >
-          </li>
-          <li class="dropdown">
-            <a
-              href="#"
-              class="drop-toggle"
-              aria-haspopup="true"
-              aria-expanded="false"
-              accesskey="a"
-              ><u class="access-key">A</u>bout Us ▾</a
-            >
-            <ul class="dropdown-menu">
-              <li>
-                <a href="ourstory.html" accesskey="r"
-                  >Ou<u class="access-key">r</u> Story</a
-                >
-              </li>
-              <li>
-                <a href="team.html" accesskey="t"
-                  ><u class="access-key">T</u>eam</a
-                >
-              </li>
-            </ul>
-          </li>
-        </ul>
-      </nav>
-    </header>
 
-    <main>
-      <section class="hero-section">
-        <div class="hero-overlay">
-          <h1>
-            A better life,
-            <span>Paw by Paw.</span>
-          </h1>
-          <p>Love. Care. &amp; Happiness .</p>
-          <div class="hero-buttons">
-            <a href="foodtreats.html" class="btn-primary"
-              >Explore All Foods & Treats</a
-            >
-            <a href="feedingequipment.html" class="btn-secondary"
-              >Shop Equipments</a
-            >
-          </div>
-        </div>
-      </section>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PAWLY - Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="shortcut icon" href="images/Products/favicon.ico" type="images/x-icon">
+</head>
 
-      <!-- Best Sellers Carousel Section -->
-      <section class="bestsellers-section">
-        <h2>Best Sellers - Loved By Thousands</h2>
-
-        <div class="carousel-wrapper">
-          <!-- Slide Arrows -->
-          <button
-            class="carousel-arrow prev-btn"
-            id="prevBtn"
-            aria-label="Previous Slide"
-          >
-            ❮
-          </button>
-          <button
-            class="carousel-arrow next-btn"
-            id="nextBtn"
-            aria-label="Next Slide"
-          >
-            ❯
-          </button>
-
-          <!-- Product carousel -->
-          <div class="carousel-track-container">
-            <div class="carousel-track" id="carouselTrack">
-              <!-- Card 1 -->
-              <div class="bestseller-card" data-id="1">
-                <span class="hot-badge">🔥 HOT</span>
-                <!-- Wrap image inside this wrapper -->
-                <div class="card-img-wrapper">
-                  <img
-                    src="images/generated-images/dogcatFood/001-dry-dog-food-chicken-and-brown-rice-main.jpg"
-                    alt="Premium Dog Dry Food Chicken And BrownRice"
-                  />
-                </div>
-                <h3>Premium Dog Dry Food Chicken And BrownRice</h3>
-                <div class="rating-stars">★★★★★</div>
-                <div class="card-price-row">
-                  <p class="price">$10.00</p>
-                  <div class="card-actions">
-                    <button
-                      class="quick-view-btn"
-                      aria-label="Quick View Product"
-                    >
-                      👁
-                    </button>
-                    <button class="fav-btn" aria-label="Add to favorites">
-                      ♥
-                    </button>
-                  </div>
-                </div>
-                <button class="shop-btn" onclick="addToCartById(1)">
-                  SHOP NOW
-                </button>
-              </div>
-
-              <!-- Card 2 -->
-              <div class="bestseller-card">
-                <span class="hot-badge">🔥 HOT</span>
-                <img
-                  src="images/generated-images/dogcatFood/002-DryDogFoodBeef&SweetPotatoMain.jpg"
-                  alt="Premium Dry Dog Food"
-                />
-                <h3>Premium Dry Dog Food</h3>
-                <div class="rating-stars">★★★★★</div>
-                <div class="card-price-row">
-                  <p class="price">$19.95</p>
-                  <div class="card-actions">
-                    <button
-                      class="quick-view-btn"
-                      aria-label="Quick View Product"
-                    >
-                      👁
-                    </button>
-                    <button class="fav-btn" aria-label="Add to favorites">
-                      ♥
-                    </button>
-                  </div>
-                </div>
-                <a href="foodtreats.html" class="shop-btn">SHOP NOW</a>
-              </div>
-
-              <!-- Card 3 -->
-              <div class="bestseller-card">
-                <span class="hot-badge">🔥 HOT</span>
-                <img
-                  src="images/generated-images/dogcatFood/021-DryCatFoodSalmonRecipeMain.jpg"
-                  alt="OrganicDryCatFoodSalmonReceipe"
-                />
-                <h3>Premium Dry Cat Food</h3>
-                <div class="rating-stars">★★★★★</div>
-                <div class="card-price-row">
-                  <p class="price">$18.50</p>
-                  <div class="card-actions">
-                    <button
-                      class="quick-view-btn"
-                      aria-label="Quick View Product"
-                    >
-                      👁
-                    </button>
-                    <button class="fav-btn" aria-label="Add to favorites">
-                      ♥
-                    </button>
-                  </div>
-                </div>
-                <a href="foodtreats.html" class="shop-btn">SHOP NOW</a>
-              </div>
-
-              <!-- Card 4 -->
-              <div class="bestseller-card">
-                <span class="hot-badge">🔥 HOT</span>
-                <img
-                  src="images/generated-images/dogcatFood/011-WetDogFoodSalmon&VeggieMain.jpg"
-                  alt="PremiumWetDogFoodSalmonAndVeggie"
-                />
-                <h3>Premium Wet Dog Food Salmon And Veggie</h3>
-                <div class="rating-stars">★★★★★</div>
-                <div class="card-price-row">
-                  <p class="price">$20.50</p>
-                  <div class="card-actions">
-                    <button
-                      class="quick-view-btn"
-                      aria-label="Quick View Product"
-                    >
-                      👁
-                    </button>
-                    <button class="fav-btn" aria-label="Add to favorites">
-                      ♥
-                    </button>
-                  </div>
-                </div>
-                <a href="foodtreats.html" class="shop-btn">SHOP NOW</a>
-              </div>
-
-              <!-- Card 5 -->
-              <div class="bestseller-card">
-                <span class="hot-badge">🔥 HOT</span>
-                <img
-                  src="images/generated-images/dogcatFood/005-DryDogFoodTurkey&PumpkinMain.jpg"
-                  alt="Premium Dog Food Turkey & pumpkin"
-                />
-                <h3>Premium Dog Food Turkey & pumpkin</h3>
-                <div class="rating-stars">★★★★★</div>
-                <div class="card-price-row">
-                  <p class="price">$22.00</p>
-                  <div class="card-actions">
-                    <button
-                      class="quick-view-btn"
-                      aria-label="Quick View Product"
-                    >
-                      👁
-                    </button>
-                    <button class="fav-btn" aria-label="Add to favorites">
-                      ♥
-                    </button>
-                  </div>
-                </div>
-                <a href="foodtreats.html" class="shop-btn">SHOP NOW</a>
-              </div>
-
-              <!-- Card 6 -->
-              <div class="bestseller-card">
-                <span class="hot-badge">🔥 HOT</span>
-                <img
-                  src="images/generated-images/dogcatFood/006-DryDogFoodDuck&QuinoaMain.jpg"
-                  alt="Premium Dry Dog Food Duck And Quinoa"
-                />
-                <h3>Premium Dry Dog Food Duck And Quinoa</h3>
-                <div class="rating-stars">★★★★★</div>
-                <div class="card-price-row">
-                  <p class="price">$21.00</p>
-                  <div class="card-actions">
-                    <button
-                      class="quick-view-btn"
-                      aria-label="Quick View Product"
-                    >
-                      👁
-                    </button>
-                    <button class="fav-btn" aria-label="Add to favorites">
-                      ♥
-                    </button>
-                  </div>
-                </div>
-                <a href="foodtreats.html" class="shop-btn">SHOP NOW</a>
-              </div>
-
-              <!-- Card 7 -->
-              <div class="bestseller-card">
-                <span class="hot-badge">🔥 HOT</span>
-                <img
-                  src="images/generated-images/dogcatFood/007-DryDogFoodSensitiveSkinFishMain.jpg"
-                  alt="Premium Dry Dog Food Sensitive Skin Fish"
-                />
-                <h3>Premium Dry Dog Food Sensitive Skin Fish</h3>
-                <div class="rating-stars">★★★★★</div>
-                <div class="card-price-row">
-                  <p class="price">$17.50</p>
-                  <div class="card-actions">
-                    <button
-                      class="quick-view-btn"
-                      aria-label="Quick View Product"
-                    >
-                      👁
-                    </button>
-                    <button class="fav-btn" aria-label="Add to favorites">
-                      ♥
-                    </button>
-                  </div>
-                </div>
-                <a href="foodtreats.html" class="shop-btn">SHOP NOW</a>
-              </div>
-
-              <!-- Card 8 -->
-              <div class="bestseller-card">
-                <span class="hot-badge">🔥 HOT</span>
-                <img
-                  src="images/generated-images/dogcatFood/008-DryDogFoodSeniorCareChickenMain.jpg"
-                  alt="Premium Dry Dog Food Senior Care Chicken"
-                />
-                <h3>Premium Dry Dog Food Senior Care Chicken</h3>
-                <div class="rating-stars">★★★★★</div>
-                <div class="card-price-row">
-                  <p class="price">$19.00</p>
-                  <div class="card-actions">
-                    <button
-                      class="quick-view-btn"
-                      aria-label="Quick View Product"
-                    >
-                      👁
-                    </button>
-                    <button class="fav-btn" aria-label="Add to favorites">
-                      ♥
-                    </button>
-                  </div>
-                </div>
-                <a href="foodtreats.html" class="shop-btn">SHOP NOW</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Updates / News Section -->
-      <section class="updates-section">
-        <h2>PAWLY Updates</h2>
-
-        <div class="updates-container">
-          <!-- Slide 1 -->
-          <div class="update-slide active-slide">
-            <div class="update-image">
-              <img
-                src="images/Products/newYearPromo.jpeg"
-                alt="New Year Promotion"
-              />
-            </div>
-            <div class="update-content">
-              <p class="update-meta">
-                Pawly Admin • Jan 1, 2026 • 0 comments
-              </p>
-              <h3>New Year Dog Food Promotion</h3>
-              <p class="update-text">
-                New year, new treats, same endless love! Make every meal a little more special for your furry friend!
-              </p>
-              <a href="events.html#new-year-promo" class="read-more"
-                >READ MORE &rarr;</a
-              >
-            </div>
-          </div>
-
-          <!-- Slide 2 -->
-          <div class="update-slide">
-            <div class="update-image">
-              <img
-                src="images/Products/christmasPromo.jpeg"
-                alt="Christmas Dry Food Special"
-              />
-            </div>
-            <div class="update-content">
-              <p class="update-meta">
-                PAWLY Admin • Dec 15, 2025 • 4 comments
-              </p>
-              <h3>Christmas DRY FOOD Special</h3>
-              <p class="update-text">
-                The Best Gifts Come with Paws.
-                Make this Christmas extra special with wholesome meals and festive treats for your beloved furry friends.
-              </p>
-              <a href="events.html#christmas-promo" class="read-more"
-                >READ MORE ➔</a
-              >
-            </div>
-          </div>
-
-          <!-- Slide 3 -->
-          <div class="update-slide">
-            <div class="update-image">
-              <img
-                src="images/Products/christmasPawty.jpeg"
-                alt="Christmas Pawty"
-              />
-            </div>
-            <div class="update-content">
-              <p class="update-meta">
-                PAWLY Admin • Mar 05, 2026 • 5 comments
-              </p>
-              <h3>Join Our Christmas Pawty </h3>
-              <p class="update-text">
-                Celebrate the holidays with delicious meals, festive gift boxes, and pawsome deals for your furry family.
-              </p>
-              <a href="events.html#tasting-event" class="read-more"
-                >READ MORE &rarr;</a
-              >
-            </div>
-          </div>
-
-          <!-- Arrows inside content area -->
-          <div class="update-nav-buttons">
-            <button id="updatePrevBtn" aria-label="Previous Slide">❮</button>
-            <button id="updateNextBtn" aria-label="Next Slide">❯</button>
-          </div>
-        </div>
-
-        <!-- Dots Indicator -->
-        <div class="update-dots">
-          <span
-            class="update-dot active-update-dot"
-            onclick="setUpdateSlide(0)"
-          ></span>
-          <span class="update-dot" onclick="setUpdateSlide(1)"></span>
-          <span class="update-dot" onclick="setUpdateSlide(2)"></span>
-        </div>
-      </section>
-
-      <!-- Subscription Banner & Why Choose Us Section -->
-      <section class="promo-why-us-section">
-        <!-- Subscription Promo Banner -->
-        <div class="subscription-banner">
-          <div class="banner-text">
-            <span class="banner-badge">EXCLUSIVE SAVINGS</span>
-            <h2>PAWLY Club Subscription</h2>
-            <p>
-              Fresh specialty organic dog and cat food delivered to your door monthly. Save up to
-              25% off regular prices!
-            </p>
-            <a href="subscription.html" class="banner-btn">SUBSCRIBE NOW</a>
-          </div>
-          <div class="banner-image">
-            <img
-              src="images/Products/subindex.jpeg"
-              alt="Pawly Subscription Dog And Cat Food"
-            />
-          </div>
-        </div>
-
-        <!-- Why Choose Us Grid -->
-        <div class="why-choose-us">
-          <h2>Why Choose Pawly?</h2>
-          <div class="features-grid">
-            <!-- Feature 1 -->
-            <div class="feature-card">
-              <div class="feature-icon">🐶</div>
-              <h3>quality Ingredients</h3>
-              <p>
-                We carefully select quality Ingredients to provide nutritions and delicious meals for your beloved pets.
-              </p>
-            </div>
-
-            <!-- Feature 2 -->
-            <div class="feature-card">
-              <div class="feature-icon">🐱</div>
-              <h3>Made with love</h3>
-              <p>
-                Every product is chosen with love and care to keep your furry friends happy, healthy, and satisfied.
-              </p>
-            </div>
-
-            <!-- Feature 3 -->
-            <div class="feature-card">
-              <div class="feature-icon">🔥</div>
-              <h3>Everything in One Place</h3>
-              <p>
-                From everyday meals to tasty treats, find everything your dogs and cats need in one convenient place.
-              </p>
-            </div>
-
-            <!-- Feature 4 -->
-            <div class="feature-card">
-              <div class="feature-icon">☘️</div>
-              <h3>Happiness You Can Trust</h3>
-              <p>
-                Your pets deserve the best, and we're here to make every mealtime a moment of joy and love. 
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Gallery Grid Section -->
-      <section class="gallery-grid-section">
-        <div class="gallery-header">
-          <p class="gallery-subtitle">PAWLY. PET LOVE & CARE </p>
-          <h2>Happiness Comes with Paws</h2>
-          <p class="gallery-motto">
-            Every little paw has a story. Discover the joy of happy pets, healthy meals, and special moments shared with their favorite humans.
-          </p>
-        </div>
-
-        <div class="photo-grid">
-          <!-- Item 1: Tall Left -->
-          <div class="grid-item tall">
-            <img src="images/Products/galleryImage1.jpeg" alt="Gallery Image 1" />
-          </div>
-
-          <!-- Column 2: Stacked Middle Images -->
-          <div class="grid-column-stacked">
-            <div class="grid-item short">
-              <img
-                src="images/Products/galleryImage2.jpeg"
-                alt="Gallery Image 2"
-              />
-            </div>
-            <div class="grid-item short">
-              <img
-                src="images/Products/galleryImage3.jpeg"
-                alt="Gallery Image 3"
-              />
-            </div>
-          </div>
-
-          <!-- Item 3: Tall Center-Right -->
-          <div class="grid-item tall">
-            <img src="images/Products/galleryImage4.jpeg" alt="Gallery Image 4" />
-          </div>
-
-          <!-- Item 4: Tall Right -->
-          <div class="grid-item tall">
-            <img src="images/Products/galleryImage5.jpeg" alt="Gallery Image 5" />
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <!-- Floating Favorites Widget Button -->
-    <button
-      class="floating-fav-btn"
-      id="floatingFavBtn"
-      aria-label="View Favorited Products"
-    >
-      <span class="floating-fav-icon">♥</span>
-      <span class="fav-count-badge" id="favCountBadge">0</span>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="brand" accesskey="h">
+      <img src="images/pawlyLogo.jpeg" alt="PAWLY Logo" class="site-logo" />
+      <span>PAWLY</span>
+    </a>
+    <button class="toggler" aria-label="Toggle navigation" aria-expanded="false">
+      ☰
     </button>
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li>
+          <a href="index.html" class="active" accesskey="o">H<u class="access-key">o</u>me</a>
+        </li>
+        <li class="dropdown">
+          <a href="#" class="drop-toggle" aria-haspopup="true" aria-expanded="false" accesskey="s"><u
+              class="access-key">S</u>hop ▾</a>
+          <ul class="dropdown-menu">
+            <li>
+              <a href="foodtreats.html" accesskey="t">Food &amp; <u class="access-key">T</u>reats</a>
+            </li>
+            <li>
+              <a href="feedingequipment.html" accesskey="q">FeedingE<u class="access-key">q</u>uipment</a>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <a href="subscription.html" accesskey="u">S<u class="access-key">u</u>bscription</a>
+        </li>
+        <li>
+          <a href="events.html" accesskey="w"><u class="access-key">W</u>orkshops &amp; Events</a>
+        </li>
+        <li>
+          <a href="cart.html" accesskey="c">🛒 <u class="access-key">C</u>art</a>
+        </li>
+        <li>
+          <a href="contact.html" accesskey="n">Co<u class="access-key">n</u>tact</a>
+        </li>
+        <li class="dropdown">
+          <a href="#" class="drop-toggle" aria-haspopup="true" aria-expanded="false" accesskey="a"><u
+              class="access-key">A</u>bout Us ▾</a>
+          <ul class="dropdown-menu">
+            <li>
+              <a href="ourstory.html" accesskey="r">Ou<u class="access-key">r</u> Story</a>
+            </li>
+            <li>
+            <li><a href="team.html" accesskey="t"><u class="access-key">W</u>hyPawly</a></li>
+        </li>
+      </ul>
+      </li>
+      </ul>
+    </nav>
+  </header>
 
-    <!-- Favorites panel -->
-    <div class="fav-modal-overlay" id="favModalOverlay">
-      <div class="fav-modal">
-        <div class="fav-modal-header">
-          <h3>Your Favorites ♥</h3>
-          <button class="close-fav-modal" id="closeFavModal">&times;</button>
-        </div>
-        <div class="fav-modal-body" id="favModalList">
-          <p class="empty-msg">No favorited items yet!</p>
+  <main>
+    <section class="hero-section">
+      <div class="slideshow-container">
+        <img class="slide" src="images/Products/pawlyPetPlayMeetup.png">
+        <img class="slide" src="images/Products/christmaspromo.jpg">
+        <img class="slide" src="images/Products/cozyPuppyandKittenPlaytime.png">
+        <img class="slide" src="images/Products/newYearPromo.jpeg">
+
+        <span class="prev" onclick="changeSlide(-1)">❮</span>
+        <span class="next" onclick="changeSlide(1)">❯</span>
+      </div>
+
+      <div class="dot-container">
+        <span class="dot" onclick="goToSlide(1)"></span>
+        <span class="dot" onclick="goToSlide(2)"></span>
+        <span class="dot" onclick="goToSlide(3)"></span>
+        <span class="dot" onclick="goToSlide(4)"></span>
+      </div>
+      <div class="hero-overlay">
+        <h1>
+          A better life,
+          <span>Paw by Paw.</span>
+        </h1>
+        <p>Love. Care. &amp; Happiness .</p>
+        <div class="hero-buttons">
+          <a href="foodtreats.html" class="btn-primary">Explore All Foods & Treats</a>
+          <a href="feedingequipment.html" class="btn-secondary">Shop Equipments</a>
         </div>
       </div>
-    </div>
+    </section>
 
-    <!-- Scroll To Top Button -->
-    <button
-      id="scrollTopBtn"
-      class="scroll-top-btn"
-      aria-label="Scroll to top"
-      title="Scroll to top"
-    >
-      &#8593;
-      <!-- Up Arrow Icon -->
-    </button>
+    <!-- Best Sellers Carousel Section -->
+    <section class="bestsellers-section">
+      <h2>Best Sellers - Loved By Thousands</h2>
 
-    <!-- Product Quick View Modal -->
-    <div class="qv-modal-overlay" id="qvModalOverlay">
-      <div class="qv-modal">
-        <button class="qv-close-btn" id="qvCloseBtn">&times;</button>
-        <div class="qv-content">
-          <!-- Main Image & Extra Thumbnails Container -->
-          <div class="qv-media-container">
-            <div class="qv-image-container">
-              <img
-                src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
-                alt="Product Image"
-                id="qvImg"
-              />
-            </div>
-
-            <!-- Extra view thumbnails requested by instructor -->
-            <div class="qv-thumbnail-gallery">
-              <button
-                type="button"
-                class="qv-thumb active"
-                onclick="switchQvImage(this, 'front')"
-              >
-                <img
-                  id="qvThumb1"
-                  src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
-                  alt="Front View"
-                />
-              </button>
-              <button
-                type="button"
-                class="qv-thumb"
-                onclick="switchQvImage(this, 'back')"
-              >
-                <img
-                  id="qvThumb2"
-                  src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
-                  alt="Back Packaging View"
-                />
-              </button>
-              <button
-                type="button"
-                class="qv-thumb"
-                onclick="switchQvImage(this, 'detail')"
-              >
-                <img
-                  id="qvThumb3"
-                  src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
-                  alt=" Detail View"
-                />
-              </button>
-            </div>
-          </div>
-          <div class="qv-details">
-            <h2 id="qvTitle">Product Name</h2>
-            <div class="rating-stars">
-              ★★★★★ <span class="qv-reviews" id="qvRating">(4.9 / 5)</span>
-            </div>
-
-            <div class="qv-meta">
-              <p>
-                <strong>Category:</strong>
-                <span id="qvCategory">Premium Dry Dog Food</span>
-              </p>
-              <p>
-                <strong>Origin:</strong> <span id="qvOrigin">The USA</span>
-              </p>
-              <p>
-                <strong>Level:</strong> <span id="qvRoast">Adult Small Dogs</span>
-              </p>
-              <p>
-                <strong>Availability:</strong>
-                <span id="qvAvailability" class="qv-stock">In Stock</span>
-              </p>
-            </div>
-
-            <div class="qv-price" id="qvPrice">$0.00</div>
-
-            <div class="qv-desc-box">
-              <h3>Description</h3>
-              <p id="qvDesc">Product description will appear here.</p>
-
-              <p><strong>Notes:</strong> <span id="qvNotes"></span></p>
-              <p>
-                <strong>Recommended:</strong> <span id="qvBrew"></span>
-              </p>
-              <p><strong>Benefits:</strong> <span id="qvBenefits"></span></p>
-            </div>
-
-            <!-- ADD THIS BLOCK RIGHT ABOVE YOUR "SHOP NOW" BUTTON -->
-            <div class="purchase-options-group">
-              <label class="purchase-option active">
-                <input
-                  type="radio"
-                  name="purchaseType"
-                  value="onetime"
-                  checked
-                  onchange="togglePurchaseType('onetime')"
-                />
-                <span class="option-details">
-                  <span class="option-title">One-Time Purchase</span>
-                  <span class="option-price" id="qvOneTimePrice">$18.50</span>
-                </span>
-              </label>
-
-              <label class="purchase-option">
-                <input
-                  type="radio"
-                  name="purchaseType"
-                  value="subscribe"
-                  onchange="togglePurchaseType('subscribe')"
-                />
-                <span class="option-details">
-                  <span class="option-title">Subscribe &amp; Save 10% ✨</span>
-                  <span class="option-price" id="qvSubPrice"
-                    >$16.65 <small>/ every 2 weeks</small></span
-                  >
-                </span>
-              </label>
-            </div>
-
-            <button type="button" class="shop-btn qv-buy-btn" id="qvBuyNowBtn">
-              BUY NOW
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- First-Time Visitor Welcome Popup Modal -->
-    <div class="welcome-modal-overlay" id="welcomeModalOverlay">
-      <div class="welcome-modal-card">
-        <!-- Close Button (X) -->
-        <button
-          class="welcome-close-btn"
-          id="closeWelcomeModalBtn"
-          aria-label="Close modal"
-        >
-          &times;
+      <div class="carousel-wrapper">
+        <!-- Slide Arrows -->
+        <button class="carousel-arrow prev-btn" id="prevBtn" aria-label="Previous Slide">
+          ❮
+        </button>
+        <button class="carousel-arrow next-btn" id="nextBtn" aria-label="Next Slide">
+          ❯
         </button>
 
-        <!-- Left Column: Featured Coffee Image -->
-        <div class="welcome-media-col">
-          <img
-            src="images/generated-images/dogcatFood/003DryDogFoodSalmon&OatmealMain.jpg"
-            alt="Premium Dry Dog Food"
-          />
+        <!-- Product carousel -->
+        <div class="carousel-track-container">
+          <div class="carousel-track" id="carouselTrack">
+            <!-- Card 1 -->
+            <div class="bestseller-card" data-id="1">
+              <span class="hot-badge">🔥 HOT</span>
+              <!-- Wrap image inside this wrapper -->
+              <div class="card-img-wrapper">
+                <img src="images/generated-images/dogcatFood/001-dry-dog-food-chicken-and-brown-rice-main.jpg"
+                  alt="Premium Dog Dry Food Chicken And BrownRice" />
+              </div>
+              <h3>Premium Dog Dry Food Chicken And BrownRice</h3>
+              <div class="rating-stars">★★★★★</div>
+              <div class="card-price-row">
+                <p class="price">$10.00</p>
+                <div class="card-actions">
+                  <button class="quick-view-btn" aria-label="Quick View Product">
+                    👁
+                  </button>
+                  <button class="fav-btn" aria-label="Add to favorites">
+                    ♥
+                  </button>
+                </div>
+              </div>
+              <button class="shop-btn" onclick="addToCartById(1)">
+                SHOP NOW
+              </button>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bestseller-card">
+              <span class="hot-badge">🔥 HOT</span>
+              <img src="images/generated-images/dogcatFood/002-DryDogFoodBeef&SweetPotatoMain.jpg"
+                alt="Premium Dry Dog Food" />
+              <h3>Premium Dry Dog Food</h3>
+              <div class="rating-stars">★★★★★</div>
+              <div class="card-price-row">
+                <p class="price">$19.95</p>
+                <div class="card-actions">
+                  <button class="quick-view-btn" aria-label="Quick View Product">
+                    👁
+                  </button>
+                  <button class="fav-btn" aria-label="Add to favorites">
+                    ♥
+                  </button>
+                </div>
+              </div>
+              <a href="foodtreats.html" class="shop-btn">SHOP NOW</a>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bestseller-card">
+              <span class="hot-badge">🔥 HOT</span>
+              <img src="images/generated-images/dogcatFood/021-DryCatFoodSalmonRecipeMain.jpg"
+                alt="Premium dry cat food with salmon recipe" />
+              <h3>Premium Dry Cat Food</h3>
+              <div class="rating-stars">★★★★★</div>
+              <div class="card-price-row">
+                <p class="price">$18.50</p>
+                <div class="card-actions">
+                  <button class="quick-view-btn" aria-label="Quick View Product">
+                    👁
+                  </button>
+                  <button class="fav-btn" aria-label="Add to favorites">
+                    ♥
+                  </button>
+                </div>
+              </div>
+              <a href="foodtreats.html" class="shop-btn">SHOP NOW</a>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="bestseller-card">
+              <span class="hot-badge">🔥 HOT</span>
+              <img src="images/generated-images/dogcatFood/011-WetDogFoodSalmon&VeggieMain.jpg"
+                alt="PremiumWetDogFoodSalmonAndVeggie" />
+              <h3>Premium Wet Dog Food Salmon And Veggie</h3>
+              <div class="rating-stars">★★★★★</div>
+              <div class="card-price-row">
+                <p class="price">$20.50</p>
+                <div class="card-actions">
+                  <button class="quick-view-btn" aria-label="Quick View Product">
+                    👁
+                  </button>
+                  <button class="fav-btn" aria-label="Add to favorites">
+                    ♥
+                  </button>
+                </div>
+              </div>
+              <a href="foodtreats.html" class="shop-btn">SHOP NOW</a>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="bestseller-card">
+              <span class="hot-badge">🔥 HOT</span>
+              <img src="images/generated-images/dogcatFood/005-DryDogFoodTurkey&PumpkinMain.jpg"
+                alt="Premium Dog Food Turkey & pumpkin" />
+              <h3>Premium Dog Food Turkey & pumpkin</h3>
+              <div class="rating-stars">★★★★★</div>
+              <div class="card-price-row">
+                <p class="price">$22.00</p>
+                <div class="card-actions">
+                  <button class="quick-view-btn" aria-label="Quick View Product">
+                    👁
+                  </button>
+                  <button class="fav-btn" aria-label="Add to favorites">
+                    ♥
+                  </button>
+                </div>
+              </div>
+              <a href="foodtreats.html" class="shop-btn">SHOP NOW</a>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="bestseller-card">
+              <span class="hot-badge">🔥 HOT</span>
+              <img src="images/generated-images/dogcatFood/006-DryDogFoodDuck&QuinoaMain.jpg"
+                alt="Premium Dry Dog Food Duck And Quinoa" />
+              <h3>Premium Dry Dog Food Duck And Quinoa</h3>
+              <div class="rating-stars">★★★★★</div>
+              <div class="card-price-row">
+                <p class="price">$21.00</p>
+                <div class="card-actions">
+                  <button class="quick-view-btn" aria-label="Quick View Product">
+                    👁
+                  </button>
+                  <button class="fav-btn" aria-label="Add to favorites">
+                    ♥
+                  </button>
+                </div>
+              </div>
+              <a href="foodtreats.html" class="shop-btn">SHOP NOW</a>
+            </div>
+
+            <!-- Card 7 -->
+            <div class="bestseller-card">
+              <span class="hot-badge">🔥 HOT</span>
+              <img src="images/generated-images/dogcatFood/007-DryDogFoodSensitiveSkinFishMain.jpg"
+                alt="Premium Dry Dog Food Sensitive Skin Fish" />
+              <h3>Premium Dry Dog Food Sensitive Skin Fish</h3>
+              <div class="rating-stars">★★★★★</div>
+              <div class="card-price-row">
+                <p class="price">$17.50</p>
+                <div class="card-actions">
+                  <button class="quick-view-btn" aria-label="Quick View Product">
+                    👁
+                  </button>
+                  <button class="fav-btn" aria-label="Add to favorites">
+                    ♥
+                  </button>
+                </div>
+              </div>
+              <a href="foodtreats.html" class="shop-btn">SHOP NOW</a>
+            </div>
+
+            <!-- Card 8 -->
+            <div class="bestseller-card">
+              <span class="hot-badge">🔥 HOT</span>
+              <img src="images/generated-images/dogcatFood/008-DryDogFoodSeniorCareChickenMain.jpg"
+                alt="Premium Dry Dog Food Senior Care Chicken" />
+              <h3>Premium Dry Dog Food Senior Care Chicken</h3>
+              <div class="rating-stars">★★★★★</div>
+              <div class="card-price-row">
+                <p class="price">$19.00</p>
+                <div class="card-actions">
+                  <button class="quick-view-btn" aria-label="Quick View Product">
+                    👁
+                  </button>
+                  <button class="fav-btn" aria-label="Add to favorites">
+                    ♥
+                  </button>
+                </div>
+              </div>
+              <a href="foodtreats.html" class="shop-btn">SHOP NOW</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Updates / News Section -->
+    <section class="updates-section">
+      <h2>PAWLY Updates</h2>
+
+      <div class="updates-container">
+        <!-- Slide 1 -->
+        <div class="update-slide active-slide">
+          <div class="update-image">
+            <img src="images/Products/newYearPromo.jpeg" alt="New Year Promotion" />
+          </div>
+          <div class="update-content">
+            <p class="update-meta">
+              Pawly Admin • Jan 1, 2026 • 0 comments
+            </p>
+            <h3>New Year Dog Food Promotion</h3>
+            <p class="update-text">
+              New year, new treats, same endless love! Make every meal a little more special for your furry friend!
+            </p>
+            <a href="events.html#new-year-promo" class="read-more">READ MORE &rarr;</a>
+          </div>
         </div>
 
-        <!-- Right Column: Discount Offer & Form -->
-        <div class="welcome-content-col">
-          <h2>WELCOME!</h2>
-          <h3>TAKE 10% OFF YOUR FIRST PURCHASE</h3>
+        <!-- Slide 2 -->
+        <div class="update-slide">
+          <div class="update-image">
+            <img src="images/Products/christmasPromo.jpeg" alt="Christmas Dry Food Special" />
+          </div>
+          <div class="update-content">
+            <p class="update-meta">
+              PAWLY Admin • Dec 15, 2025 • 4 comments
+            </p>
+            <h3>Christmas DRY FOOD Special</h3>
+            <p class="update-text">
+              The Best Gifts Come with Paws.
+              Make this Christmas extra special with wholesome meals and festive treats for your beloved furry friends.
+            </p>
+            <a href="events.html#christmas-promo" class="read-more">READ MORE ➔</a>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="update-slide">
+          <div class="update-image">
+            <img src="images/Products/christmasPawty.jpeg" alt="Christmas Pawty" />
+          </div>
+          <div class="update-content">
+            <p class="update-meta">
+              PAWLY Admin • Mar 05, 2026 • 5 comments
+            </p>
+            <h3>Join Our Christmas Pawty </h3>
+            <p class="update-text">
+              Celebrate the holidays with delicious meals, festive gift boxes, and pawsome deals for your furry family.
+            </p>
+            <a href="events.html#tasting-event" class="read-more">READ MORE &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Arrows inside content area -->
+        <div class="update-nav-buttons">
+          <button id="updatePrevBtn" aria-label="Previous Slide">❮</button>
+          <button id="updateNextBtn" aria-label="Next Slide">❯</button>
+        </div>
+      </div>
+
+      <!-- Dots Indicator -->
+      <div class="update-dots">
+        <span class="update-dot active-update-dot" onclick="setUpdateSlide(0)"></span>
+        <span class="update-dot" onclick="setUpdateSlide(1)"></span>
+        <span class="update-dot" onclick="setUpdateSlide(2)"></span>
+      </div>
+    </section>
+
+    <!-- Live dog fact from the Dog API -->
+    <section class="pet-fact-section" aria-labelledby="pet-fact-title">
+      <div class="pet-fact-card">
+        <div class="pet-fact-copy">
+          <span class="pet-fact-eyebrow">PAWLY PET FACT</span>
+          <h2 id="pet-fact-title">A little more about our best friends</h2>
+          <p id="petFactText" aria-live="polite" role="status">Loading a dog fact…</p>
+          <a class="pet-fact-source" href="https://dogapi.dog/" target="_blank" rel="noopener noreferrer">
+            Facts provided by Dog API
+          </a>
+        </div>
+        <button class="pet-fact-button" id="newPetFactButton" type="button">
+          Show another fact <span aria-hidden="true">↻</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Subscription Banner & Why Choose Us Section -->
+    <section class="promo-why-us-section">
+      <!-- Subscription Promo Banner -->
+      <div class="subscription-banner">
+        <div class="banner-text">
+          <span class="banner-badge">EXCLUSIVE SAVINGS</span>
+          <h2>PAWLY Club Subscription</h2>
           <p>
-            New customers save 10% on their first Pawly order! Enter
-            your email below to get your 10% promo code and stay tuned for Organic Food for your pets.
+            Fresh specialty organic dog and cat food delivered to your door monthly. Save up to
+            25% off regular prices!
           </p>
+          <a href="subscription.html" class="banner-btn">SUBSCRIBE NOW</a>
+        </div>
+        <div class="banner-image">
+          <img src="images/Products/subindex.jpeg" alt="Pawly Subscription Dog And Cat Food" />
+        </div>
+      </div>
 
-          <form
-            id="welcomeSubscribeForm"
-            onsubmit="
-              event.preventDefault();
-              handleWelcomeSubscribe();
-            "
-          >
-            <input
-              type="email"
-              id="welcomeEmailInput"
-              placeholder="enter email address"
-              required
-            />
-            <button type="submit" class="welcome-submit-btn">
-              YES, PLEASE
+      <!-- Why Choose Us Grid -->
+      <div class="why-choose-us">
+        <h2>Why Choose Pawly?</h2>
+        <div class="features-grid">
+          <!-- Feature 1 -->
+          <div class="feature-card">
+            <div class="feature-icon">🐶</div>
+            <h3>quality Ingredients</h3>
+            <p>
+              We carefully select quality Ingredients to provide nutritions and delicious meals for your beloved pets.
+            </p>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="feature-card">
+            <div class="feature-icon">🐱</div>
+            <h3>Made with love</h3>
+            <p>
+              Every product is chosen with love and care to keep your furry friends happy, healthy, and satisfied.
+            </p>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="feature-card">
+            <div class="feature-icon">🔥</div>
+            <h3>Everything in One Place</h3>
+            <p>
+              From everyday meals to tasty treats, find everything your dogs and cats need in one convenient place.
+            </p>
+          </div>
+
+          <!-- Feature 4 -->
+          <div class="feature-card">
+            <div class="feature-icon">☘️</div>
+            <h3>Happiness You Can Trust</h3>
+            <p>
+              Your pets deserve the best, and we're here to make every mealtime a moment of joy and love.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Grid Section -->
+    <section class="gallery-grid-section">
+      <div class="gallery-header">
+        <p class="gallery-subtitle">PAWLY. PET LOVE & CARE </p>
+        <h2>Happiness Comes with Paws</h2>
+        <p class="gallery-motto">
+          Every little paw has a story. Discover the joy of happy pets, healthy meals, and special moments shared with
+          their favorite humans.
+        </p>
+      </div>
+
+      <div class="photo-grid">
+        <!-- Item 1: Tall Left -->
+        <div class="grid-item tall">
+          <img src="images/Products/galleryImage1.jpeg" alt="Gallery Image 1" />
+        </div>
+
+        <!-- Column 2: Stacked Middle Images -->
+        <div class="grid-column-stacked">
+          <div class="grid-item short">
+            <img src="images/Products/galleryImage2.jpeg" alt="Gallery Image 2" />
+          </div>
+          <div class="grid-item short">
+            <img src="images/Products/galleryImage3.jpeg" alt="Gallery Image 3" />
+          </div>
+        </div>
+
+        <!-- Item 3: Tall Center-Right -->
+        <div class="grid-item tall">
+          <img src="images/Products/galleryImage4.jpeg" alt="Gallery Image 4" />
+        </div>
+
+        <!-- Item 4: Tall Right -->
+        <div class="grid-item tall">
+          <img src="images/Products/galleryImage5.jpeg" alt="Gallery Image 5" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Favorites Widget Button -->
+  <button class="floating-fav-btn" id="floatingFavBtn" aria-label="View Favorited Products">
+    <span class="floating-fav-icon">♥</span>
+    <span class="fav-count-badge" id="favCountBadge">0</span>
+  </button>
+
+  <!-- Favorites panel -->
+  <div class="fav-modal-overlay" id="favModalOverlay">
+    <div class="fav-modal">
+      <div class="fav-modal-header">
+        <h3>Your Favorites ♥</h3>
+        <button class="close-fav-modal" id="closeFavModal">&times;</button>
+      </div>
+      <div class="fav-modal-body" id="favModalList">
+        <p class="empty-msg">No favorited items yet!</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll To Top Button -->
+  <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top" title="Scroll to top">
+    &#8593;
+    <!-- Up Arrow Icon -->
+  </button>
+
+  <!-- Product Quick View Modal -->
+  <div class="qv-modal-overlay" id="qvModalOverlay">
+    <div class="qv-modal">
+      <button class="qv-close-btn" id="qvCloseBtn">&times;</button>
+      <div class="qv-content">
+        <!-- Main Image & Extra Thumbnails Container -->
+        <div class="qv-media-container">
+          <div class="qv-image-container">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+              alt="Product Image" id="qvImg" />
+          </div>
+
+          <!-- Extra view thumbnails  -->
+          <div class="qv-thumbnail-gallery">
+            <button type="button" class="qv-thumb active" onclick="switchQvImage(this, 'front')">
+              <img id="qvThumb1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                alt="Front View" />
             </button>
-          </form>
+            <button type="button" class="qv-thumb" onclick="switchQvImage(this, 'back')">
+              <img id="qvThumb2" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                alt="Back Packaging View" />
+            </button>
+            <button type="button" class="qv-thumb" onclick="switchQvImage(this, 'detail')">
+              <img id="qvThumb3" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                alt=" Detail View" />
+            </button>
+          </div>
+        </div>
+        <div class="qv-details">
+          <h2 id="qvTitle">Product Name</h2>
+          <div class="rating-stars">
+            ★★★★★ <span class="qv-reviews" id="qvRating">(4.9 / 5)</span>
+          </div>
 
-          <button class="welcome-dismiss-btn" id="dismissWelcomeModalBtn">
-            MAYBE LATER
+          <div class="qv-meta">
+            <p>
+              <strong>Category:</strong>
+              <span id="qvCategory">Premium Dry Dog Food</span>
+            </p>
+            <p>
+              <strong>Origin:</strong> <span id="qvOrigin">The USA</span>
+            </p>
+            <p>
+              <strong>Protein source:</strong> <span id="qvRoast">Chicken</span>
+            </p>
+            <p>
+              <strong>Availability:</strong>
+              <span id="qvAvailability" class="qv-stock">In Stock</span>
+            </p>
+          </div>
+
+          <div class="qv-price" id="qvPrice">$0.00</div>
+
+          <div class="qv-desc-box">
+            <h3>Description</h3>
+            <p id="qvDesc">Product description will appear here.</p>
+
+            <p><strong>Key ingredients:</strong> <span id="qvNotes"></span></p>
+            <p>
+              <strong>Feeding guide:</strong> <span id="qvBrew"></span>
+            </p>
+            <p><strong>Benefits:</strong> <span id="qvBenefits"></span></p>
+          </div>
+
+          <!-- ADD THIS BLOCK RIGHT ABOVE YOUR "SHOP NOW" BUTTON -->
+          <div class="purchase-options-group">
+            <label class="purchase-option active">
+              <input type="radio" name="purchaseType" value="onetime" checked
+                onchange="togglePurchaseType('onetime')" />
+              <span class="option-details">
+                <span class="option-title">One-Time Purchase</span>
+                <span class="option-price" id="qvOneTimePrice">$18.50</span>
+              </span>
+            </label>
+
+            <label class="purchase-option">
+              <input type="radio" name="purchaseType" value="subscribe" onchange="togglePurchaseType('subscribe')" />
+              <span class="option-details">
+                <span class="option-title">Subscribe &amp; Save 10% ✨</span>
+                <span class="option-price" id="qvSubPrice">$16.65 <small>/ every 2 weeks</small></span>
+              </span>
+            </label>
+          </div>
+
+          <button type="button" class="shop-btn qv-buy-btn" id="qvBuyNowBtn">
+            BUY NOW
           </button>
-
-          <p class="welcome-disclaimer">
-            *This offer is for one time use only. Read our
-            <a href="#">Privacy Policy</a>.
-          </p>
         </div>
       </div>
     </div>
+  </div>
 
-    <!-- Footer Section -->
-    <footer class="site-footer">
-      <div class="footer-container">
-        <!-- Top Main Footer Grid -->
-        <div class="footer-grid">
-          <!-- Brand Column -->
-          <div class="footer-brand-col">
-            <h3 class="footer-logo">PAWLY</h3>
-            <p class="footer-bio">
-              PAWLY is dedicated to bringing happiness to every paw through quality pet food, nutritious meals, and thoughful care. Because every furry friend deserves a healthier, happier life filled with love.
-            </p>
-            <div class="footer-socials">
-              <!-- Instagram Icon -->
-              <a href="#" aria-label="Instagram">
-                <svg
-                  width="18"
-                  height="18"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                  <path
-                    d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
-                  ></path>
-                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                </svg>
-              </a>
-              <!-- Twitter / X Icon -->
-              <a href="#" aria-label="Twitter">
-                <svg
-                  width="18"
-                  height="18"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"
-                  ></path>
-                </svg>
-              </a>
-              <!-- YouTube Icon -->
-              <a href="#" aria-label="YouTube">
-                <svg
-                  width="18"
-                  height="18"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.96 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.96 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.96-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"
-                  ></path>
-                  <polygon
-                    points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"
-                    fill="currentColor"
-                  ></polygon>
-                </svg>
-              </a>
-              <!-- GitHub / Code Icon -->
-              <a href="#" aria-label="GitHub">
-                <svg
-                  width="18"
-                  height="18"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
-                  ></path>
-                </svg>
-              </a>
-            </div>
-            <div class="footer-reviews-badge">
-              <span
-                >Glowing Reviews on <strong>PetFood</strong> &amp;
-                <strong>Feedingequipment</strong></span
-              >
-            </div>
+  <!-- First-Time Visitor Welcome Popup Modal -->
+  <div class="welcome-modal-overlay" id="welcomeModalOverlay">
+    <div class="welcome-modal-card">
+      <!-- Close Button (X) -->
+      <button class="welcome-close-btn" id="closeWelcomeModalBtn" aria-label="Close modal">
+        &times;
+      </button>
+      <script src="js/welcomePopup.js"></script>
+
+
+      <!-- Left Column: Featured Pet Food Image -->
+      <div class="welcome-media-col">
+        <img src="images/generated-images/dogcatFood/003DryDogFoodSalmon&OatmealMain.jpg" alt="Premium Dry Dog Food" />
+      </div>
+
+      <!-- Right Column: Discount Offer & Form -->
+      <div class="welcome-content-col">
+        <h2>WELCOME!</h2>
+        <h3>TAKE 10% OFF YOUR FIRST PURCHASE</h3>
+        <p>
+          New customers save 10% on their first Pawly order! Enter
+          your email below to get your 10% promo code and stay tuned for Organic Food for your pets.
+        </p>
+
+        <form id="welcomeSubscribeForm" onsubmit="
+              event.preventDefault();
+              handleWelcomeSubscribe();
+            ">
+          <input type="email" id="welcomeEmailInput" placeholder="enter email address" required />
+          <button type="submit" class="welcome-submit-btn">
+            YES, PLEASE
+          </button>
+        </form>
+
+        <button class="welcome-dismiss-btn" id="dismissWelcomeModalBtn">
+          MAYBE LATER
+        </button>
+
+        <p class="welcome-disclaimer">
+          *This offer is for one time use only. Read our
+          <a href="#">Privacy Policy</a>.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Section -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <!-- Top Main Footer Grid -->
+      <div class="footer-grid">
+        <!-- Brand Column -->
+        <div class="footer-brand-col">
+          <h3 class="footer-logo">PAWLY</h3>
+          <p class="footer-bio">
+            PAWLY is dedicated to bringing happiness to every paw through quality pet food, nutritious meals, and
+            thoughful care. Because every furry friend deserves a healthier, happier life filled with love.
+          </p>
+          <div class="footer-socials">
+            <!-- Instagram Icon -->
+            <a href="#" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <!-- Twitter / X Icon -->
+            <a href="#" aria-label="Twitter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
+                </path>
+              </svg>
+            </a>
+            <!-- YouTube Icon -->
+            <a href="#" aria-label="YouTube">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.96 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.96 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.96-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z">
+                </path>
+                <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor"></polygon>
+              </svg>
+            </a>
+            <!-- GitHub / Code Icon -->
+            <a href="#" aria-label="GitHub">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                </path>
+              </svg>
+            </a>
           </div>
-
-          <!-- Column 1: Shop Roasts -->
-          <div class="footer-links-col">
-            <h4>Shop Pet Food</h4>
-            <ul>
-              <li><a href="foodtreats.html">Premium Dry Dog Food</a></li>
-              <li><a href="foodtreats.html">Premium Wet Dog Food</a></li>
-              <li><a href="foodtreats.html">Premium Dry Cat Food</a></li>
-              <li><a href="foodtreats.html">Premium Wet Cat Food</a></li>
-              <li><a href="foodtreats.html">Treats</a></li>
-              <li><a href="subscription.html">Bi-Weekly Subscriptions</a></li>
-            </ul>
-          </div>
-
-          <!-- Column 2: Equipment -->
-          <div class="footer-links-col">
-            <h4>Equipment</h4>
-            <ul>
-              <li><a href="equipment.html">Feeding Bowls</a></li>
-              <li><a href="equipment.html">Travel Accessories</a></li>
-              <li><a href="equipment.html">Automatic Feeders</a></li>
-              <li><a href="equipment.html">Water</a></li>
-              <li><a href="equipment.html">Enrichment</a></li>
-            </ul>
-          </div>
-
-          <!-- Column 3: Company & Support -->
-          <div class="footer-links-col">
-            <h4>Pawly</h4>
-            <ul>
-              <li><a href="ourstory.html">About Our Product</a></li>
-              <li><a href="events.html">PAWLY Christmas Pawty</a></li>
-              <li><a href="contact.html">Wholesale &amp; Partners</a></li>
-              <li><a href="contact.html">Contact Us</a></li>
-              <li><a href="#">System Status</a></li>
-            </ul>
+          <div class="footer-reviews-badge">
+            <span>Glowing Reviews on <strong>PetFood</strong> &amp;
+              <strong>Feedingequipment</strong></span>
           </div>
         </div>
 
-        <!-- Middle Section: Accepted Payments Showcase (Styled Badges) -->
-        <div class="footer-payments-section">
-          <h5 class="payments-title">Accepted Payments</h5>
-          <div class="payments-grid">
-            <div class="pay-badge visa"><span>VISA</span></div>
-            <div class="pay-badge mastercard"><span>Mastercard</span></div>
-            <div class="pay-badge amex"><span>AMEX</span></div>
-            <div class="pay-badge discover"><span>DISCOVER</span></div>
-            <div class="pay-badge afterpay"><span>afterpay</span></div>
-            <div class="pay-badge humm"><span>humm</span></div>
-            <div class="pay-badge paypal"><span>PayPal</span></div>
-            <div class="pay-badge jcb"><span>JCB</span></div>
-          </div>
+        <!-- Column 1: Shop -->
+        <div class="footer-links-col">
+          <h4>Shop Pet Food</h4>
+          <ul>
+            <li><a href="foodtreats.html">Premium Dry Dog Food</a></li>
+            <li><a href="foodtreats.html">Premium Wet Dog Food</a></li>
+            <li><a href="foodtreats.html">Premium Dry Cat Food</a></li>
+            <li><a href="foodtreats.html">Premium Wet Cat Food</a></li>
+            <li><a href="foodtreats.html">Treats</a></li>
+            <li><a href="subscription.html">Bi-Weekly Subscriptions</a></li>
+          </ul>
         </div>
 
-        <!-- Bottom Copyright & Legal Bar -->
-        <div class="footer-bottom-bar">
-          <p>&copy; 2026 Pawly, Inc. All Rights Reserved.</p>
-          <div class="footer-legal-links">
-            <a href="#">Privacy Policy</a>
-            <a href="#">Terms of Service</a>
-            <a href="#">Cookie Preferences</a>
-          </div>
+        <!-- Column 2: Equipment -->
+        <div class="footer-links-col">
+          <h4>Equipment</h4>
+          <ul>
+            <li><a href="feedingequipment.html">Feeding Bowls</a></li>
+            <li><a href="feedingequipment.html">Water Dispensers</a></li>
+            <li><a href="feedingequipment.html">Water Dispensers</a></li>
+            <li><a href="feedingequipment.html">Pet Accessories</a></li>
+            <li><a href="feedingequipment.html">Travel Accessories</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Company & Support -->
+        <div class="footer-links-col">
+          <h4>Pawly</h4>
+          <ul>
+            <li><a href="ourstory.html">About Our Product</a></li>
+            <li><a href="events.html">PAWLY Christmas Pawty</a></li>
+            <li><a href="contact.html">Wholesale &amp; Partners</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="#">System Status</a></li>
+          </ul>
         </div>
       </div>
-    </footer>
 
-    <script src="js/home.js"></script>
+      <!-- Middle Section: Accepted Payments Showcase (Styled Badges) -->
+      <div class="footer-payments-section">
+        <h5 class="payments-title">Accepted Payments</h5>
+        <div class="payments-grid">
+          <div class="pay-badge visa"><span>VISA</span></div>
+          <div class="pay-badge mastercard"><span>Mastercard</span></div>
+          <div class="pay-badge amex"><span>AMEX</span></div>
+          <div class="pay-badge discover"><span>DISCOVER</span></div>
+          <div class="pay-badge afterpay"><span>afterpay</span></div>
+          <div class="pay-badge humm"><span>humm</span></div>
+          <div class="pay-badge paypal"><span>PayPal</span></div>
+          <div class="pay-badge jcb"><span>JCB</span></div>
+        </div>
+      </div>
 
-    <script src="js/updateSlideshow.js"></script>
+      <!-- Bottom Copyright & Legal Bar -->
+      <div class="footer-bottom-bar">
+        <p>&copy; 2026 Pawly, Inc. All Rights Reserved.</p>
+        <div class="footer-legal-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Preferences</a>
+        </div>
+      </div>
+    </div>
+  </footer>
 
-    <script src="js/floatingFavbtn.js"></script>
-    <script src="js/scrollBtn.js"></script>
+  <script src="js/home.js"></script>
 
-    <!-- Load the product data first -->
-    <script src="js/product.js"></script>
-    <script src="js/quickview.js"></script>
-    <script src="js/catalog.js"></script>
-    <script src="js/card.js"></script>
-    <script src="js/cart.js"></script>
-    <script src="js/welcomePopup.js"></script>
-  </body>
+  <script src="js/updateSlideshow.js"></script>
+
+  <script src="js/floatingFavbtn.js"></script>
+  <script src="js/scrollBtn.js"></script>
+
+  <!-- Load the product data first -->
+  <script src="js/product.js"></script>
+  <script src="js/quickview.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/card.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/welcomePopup.js"></script>
+  <script src="js/slideshow.js"></script>
+  <script src="js/petFacts.js"></script>
+</body>
+
 </html>

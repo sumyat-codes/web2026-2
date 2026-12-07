@@ -46,9 +46,9 @@ document.addEventListener('click', (e) => {
         if (qvRating) qvRating.textContent = `(${product.rating} / 5.0)`;
         if (qvCategory) qvCategory.textContent = product.category;
         if (qvOrigin) qvOrigin.textContent = product.origin || '—';
-        if (qvRoast) qvRoast.textContent = product.roastLevel || '—';
-        if (qvNotes) qvNotes.textContent = Array.isArray(product.tastingNotes) ? product.tastingNotes.join(', ') : '—';
-        if (qvBrew) qvBrew.textContent = product.recommendedBrew || '—';
+        if (qvRoast) qvRoast.textContent = product.proteinSource || '—';
+        if (qvNotes) qvNotes.textContent = Array.isArray(product.keyIngredients) ? product.keyIngredients.join(', ') : '—';
+        if (qvBrew) qvBrew.textContent = product.feedingGuide || '—';
         if (qvBenefits) qvBenefits.textContent = product.benefits || '—';
         if (qvAvailability) qvAvailability.textContent = product.availability || 'In Stock';
 
@@ -135,8 +135,8 @@ if (buyNowBtn) {
             currentQuickViewProduct.name,
             finalPrice,
             img,
-            '250g',
-            'Whole Bean',
+            currentQuickViewProduct.size || '—',
+            currentQuickViewProduct.proteinSource || currentQuickViewProduct.category || '—',
             frequencyType
         );
     });

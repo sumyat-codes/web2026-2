@@ -90,7 +90,7 @@ if (buyNowBtn) {
         if (!currentQuickViewItem) return;
         const images = currentQuickViewItem.imagesSrc || [];
         const img = qvImg ? qvImg.src : (images[0] || '');
-        addToCart(currentQuickViewItem.name, currentQuickViewItem.price, img, '—', '—', 'One-Time Purchase');
+        addToCart(currentQuickViewItem.name, currentQuickViewItem.price, img, '—', currentQuickViewItem.category || '—', 'One-Time Purchase');
     });
 }
 

@@ -5,6 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Cart - PAWLY</title>
         <link rel="stylesheet" href="css/style.css">
+        <link rel="shortcut icon" href="images/Products/favicon.ico" type="images/x-icon">
     </head>
     <body>
       <header class="site-header">
@@ -19,7 +20,7 @@
         <li class="dropdown">
             <a href="#" class="drop-toggle" aria-haspopup="true" aria-expanded="false" accesskey="s"><u class="access-key">S</u>hop ▾</a>
             <ul class="dropdown-menu">
-               <li><a href="foodtreats.html" accesskey="k">FoodAn<u class="access-key">k</u>Treats</a></li>
+               <li><a href="foodtreats.html" accesskey="t">Food &amp; <u class="access-key">T</u>reats</a></li>
                 <li><a href="feedingequipment.html" accesskey="q">FeedingE<u class="access-key">q</u>uipment</a></li>
             </ul>
         </li>
@@ -31,7 +32,7 @@
             <a href="#" class="drop-toggle" aria-haspopup="true" aria-expanded="false" accesskey="a"><u class="access-key">A</u>bout Us ▾</a>
             <ul class="dropdown-menu">
                <li><a href="ourstory.html" accesskey="r">Ou<u class="access-key">r</u> Story</a></li>
-                <li><a href="team.html" accesskey="t"><u class="access-key">T</u>eam</a></li>
+                <li><a href="team.html" accesskey="t"><u class="access-key">W</u>hyPawly</a></li>
             </ul>
         </li>
     </ul>
@@ -63,14 +64,14 @@
                         <tr>
                             <td class="product-info-cell">
                                 <div class="cart-product-card">
-                                    <img src="images/generated-images/dog-food/ODDFDuck&SweetPotato.jpeg" alt="OrganicDryDogFoodDuck&SweetPotato" class="cart-item-img">
+                                    <img src="images/generated-images/dogcatFood/006-DryDogFoodDuck&QuinoaMain.jpg" alt="Duck and quinoa dry dog food" class="cart-item-img">
                                     <div class="cart-item-details">
-                                        <h2 class="item-name">Organic Dry Dog Food Duck & Sweet Potato</h2>
-                                        <span class="item-price">$18.50</span>
+                                        <h2 class="item-name">Duck And Quinoa</h2>
+                                        <span class="item-price">$16.50</span>
                                         <ul class="item-specs">
-                                            <li><span>Size:</span> 15pound</li>
-                                            <li><span>Flavor</span> Duck And Sweet Potato</li>
-                                            <li><span>Age Range(Description)</span> Senior Adult 7+</li>
+                                            <li><span>Category:</span> Premium Dry Dog Food</li>
+                                            <li><span>Protein:</span> Duck</li>
+                                            <li><span>Ingredients:</span> Quinoa and vegetables</li>
                                         </ul>
                                     </div>
                                 </div>
@@ -83,21 +84,21 @@
                                 </div>
                                 <button class="remove-item-btn">Remove</button>
                             </td>
-                            <td class="total-cell">$18.50</td>
+                            <td class="total-cell">$16.50</td>
                         </tr>
 
                         <!-- Example Cart Row 2 -->
                         <tr>
                             <td class="product-info-cell">
                                 <div class="cart-product-card">
-                                    <img src="images/generated-images/dog-food/ODCFDuk&Pumpkin.jpeg" alt="Organic Dry Cat Food Duck & Pumpkin" class="cart-item-img">
+                                    <img src="images/generated-images/dogcatFood/024-DryCatFoodDuck&PeasMain.jpg" alt="Duck and peas dry cat food" class="cart-item-img">
                                     <div class="cart-item-details">
-                                        <h2 class="item-name">Organic Dry Cat Food Duck & Pumpkin</h2>
-                                        <span class="item-price">$19.00</span>
+                                        <h2 class="item-name">Duck And Peas</h2>
+                                        <span class="item-price">$17.00</span>
                                         <ul class="item-specs">
-                                            <li><span>Size:</span> 1kg</li>
-                                            <li><span>Flavor:</span> Duck and Pumpkin</li>
-                                            <li><span>Age Range(Description)</span>:</span>Adult</li>
+                                            <li><span>Category:</span> Premium Dry Cat Food</li>
+                                            <li><span>Protein:</span> Duck</li>
+                                            <li><span>Ingredients:</span> Peas and vegetables</li>
                                         </ul>
                                     </div>
                                 </div>
@@ -110,7 +111,7 @@
                                 </div>
                                 <button class="remove-item-btn">Remove</button>
                             </td>
-                            <td class="total-cell">$19.00</td>
+                            <td class="total-cell">$17.00</td>
                         </tr>
                     </tbody>
                 </table>
@@ -149,10 +150,10 @@
 
                 <div class="order-instructions-group">
                     <label for="orderNotes">Order instructions</label>
-                    <textarea id="orderNotes" placeholder="Special delivery notes, gift notes, or grind preferences..."></textarea>
+                    <textarea id="orderNotes" placeholder="Delivery notes, gift notes, or pet feeding preferences..."></textarea>
                 </div>
 
-                <button class="checkout-btn" id="proceedCheckoutBtn">CHECKOUT ☕</button>
+                <button class="checkout-btn" id="proceedCheckoutBtn">CHECKOUT 🐶</button>
             </div>
         </div>
     </div>
@@ -160,9 +161,9 @@
      <!-- Thank You / Checkout Success Modal -->
 <div class="checkout-modal-overlay" id="checkoutSuccessModal">
     <div class="checkout-modal-card">
-        <div class="checkout-icon">☕</div>
+        <div class="checkout-icon">🐶</div>
         <h2>Thank You for Your Order!</h2>
-        <p class="order-number">Order Ref: <strong>#BB-2026-8942</strong></p>
+        <p class="order-number">Order Ref: <strong>#PW-2026-8942</strong></p>
         <p class="checkout-message">
             Your order has been successfully placed. We're carefully preparing your furry friend's favorite meals and treats. Get ready to make your pet's day a little happier!
         </p>
@@ -230,30 +231,30 @@ We believe every paw deserves the best. PAWLY brings delicious, quality food and
                 </div>
             </div>
 
-            <!-- Column 1: Shop Roasts -->
-            <div class="footer-links-col">
-                <h4>Shop Pet Food</h4>
-                <ul>
-                    <li><a href="foodtreats.html">Origin</a></li>
-                    <li><a href="foodtreats.html">Organic Dog Food</a></li>
-                    <li><a href="foodtreats.html">Organic Cat Food</a></li>
-                    <li><a href="foodtreats.html">Organic Treats</a></li>
-                    <li><a href="subscription.html">Bi-Weekly Subscriptions</a></li>
-                </ul>
-            </div>
+            <!-- Column 1: Shop -->
+          <div class="footer-links-col">
+            <h4>Shop Pet Food</h4>
+            <ul>
+              <li><a href="foodtreats.html">Premium Dry Dog Food</a></li>
+              <li><a href="foodtreats.html">Premium Wet Dog Food</a></li>
+              <li><a href="foodtreats.html">Premium Dry Cat Food</a></li>
+              <li><a href="foodtreats.html">Premium Wet Cat Food</a></li>
+              <li><a href="foodtreats.html">Treats</a></li>
+              <li><a href="subscription.html">Bi-Weekly Subscriptions</a></li>
+            </ul>
+          </div>
 
             <!-- Column 2: Equipment -->
-             <div class="footer-links-col">
+            <div class="footer-links-col">
                 <h4>Equipment</h4>
                 <ul>
-                    <li><a href="equipment.html">Feeding Machines</a></li>
-                    <li><a href="equipment.html">Nutritions For Pets</a></li>
-                    <li><a href="equipment.html">Grooming Essentials</a></li>
-                    <li><a href="equipment.html">Toys &amp; Accessories</a></li>
-                    <li><a href="equipment.html">Pet Care Essentials</a></li>
+                    <li><a href="feedingequipment.html">Feeding Bowls</a></li>
+                    <li><a href="feedingequipment.html">Water Dispensers</a></li>
+                    <li><a href="feedingequipment.html">Water Dispensers</a></li>
+                    <li><a href="feedingequipment.html">Pet Accessories</a></li>
+                    <li><a href="feedingequipment.html">Travel Accessories</a></li>
                 </ul>
             </div>
-
             <!-- Column 3: Company & Support -->
              <div class="footer-links-col">
                 <h4>PAWLY</h4>
@@ -284,7 +285,7 @@ We believe every paw deserves the best. PAWLY brings delicious, quality food and
         </div>
 
         <!-- Bottom Copyright & Legal Bar -->
-        div class="footer-bottom-bar">
+        <div class="footer-bottom-bar">
             <p>&copy; 2026 PAWLY, Inc. All Rights Reserved.</p>
             <div class="footer-legal-links">
                 <a href="#">Privacy Policy</a>

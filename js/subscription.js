@@ -18,14 +18,15 @@ document.getElementById('closeSubModal')?.addEventListener('click', () => {
 document.getElementById('subPreferencesForm')?.addEventListener('submit', (e) => {
     e.preventDefault();
 
-    const roast = document.getElementById('subRoast').value;
-    const grind = document.getElementById('subGrind').value;
+    const petType = document.getElementById('subPetType').value;
+    const productPreference = document.getElementById('subProductPreference').value;
 
     const subscriptionItem = {
         id: 'SUB-' + Date.now(),
-        name: `${currentPlan.name} (${roast})`,
+        name: `${currentPlan.name} (${petType})`,
         price: currentPlan.price,
-        grind: grind,
+        detail: productPreference,
+        frequency: 'Bi-Weekly Subscription',
         type: 'Subscription',
         quantity: 1
     };

@@ -8,7 +8,7 @@ const products = [
     ],
     "name": "Chicken And Brown Rice",
     "origin": "The USA",
-    "category": "Premimum Dry Dog Food",
+    "category": "Premium Dry Dog Food",
     "proteinSource": "Chicken",
     "price": 18.50,
     "rating": 4.9,
@@ -32,7 +32,7 @@ const products = [
     "rating": 4.8,
     "keyIngredients": ["Beef", "Sweet Potato", "Peas", "Carrots", "Natural Vitamins"],
     "feedingGuide": "Serve according to your dog's age, weight, and activity level. Divide the daily portion into two meals and always provide fresh drinking water.",
-    "description": "A nutritious and delicious dry dog food made with beed and sweet potato. This balanced receipe provides essential nutritients to support your dog's overall health, energy and well-being.",
+    "description": "A nutritious and delicious dry dog food made with beef and sweet potato. This balanced recipe provides essential nutrients to support your dog's overall health, energy, and well-being.",
     "benefits": ["Supports healthy muscle development", "Provides high-quality protein" ,"Supports healthy digestion"]
   },
   {
@@ -40,7 +40,7 @@ const products = [
     "imagesSrc": [
       "images/generated-images/dogcatFood/003DryDogFoodSalmon&OatmealMain.jpg",
       "images/generated-images/dogcatFood/003DryDogFoodSalmon&OatmealSide.jpg",
-      "images/generated-images/dogcatFood/003DryDogFoodSalmon&OatmealBack.jpgg"
+      "images/generated-images/dogcatFood/003DryDogFoodSalmon&OatmealBack.jpg"
     ],
     "name": "Salmon And Oatmeal",
     "origin": "The USA",
@@ -48,9 +48,9 @@ const products = [
     "proteinSource": "Salmon",
     "price": 28.00,
     "rating": 5.0,
-    "keyIngredients": ["Salmon", "Oatmeal", "Brown Rice", "Flexseed", "Natural Vitamins"],
+    "keyIngredients": ["Salmon", "Oatmeal", "Brown Rice", "Flaxseed", "Natural Vitamins"],
     "feedingGuide": "Serve according to your dog's age, weight and activity level. Divide the daily portion into two meals and always provide fresh drinking water.",
-    "description": "A nutritious dry dog food made with delicious salmon and wholesome oatmeal. This carefully balanced receipe provides essential nutrients to support your dog's overall health while offering a tasty and satisfying meal.",
+    "description": "A nutritious dry dog food made with delicious salmon and wholesome oatmeal. This carefully balanced recipe provides essential nutrients to support your dog's overall health while offering a tasty and satisfying meal.",
     "benefits": [ "Provides high-quality protein", 
                   "Supports healthy skin and shiny coat",
                   "Contain omega-3 fatty acids",
@@ -250,8 +250,8 @@ const products = [
     "id": 11,
     "imagesSrc": [
       "images/generated-images/dogcatFood/011-WetDogFoodSalmon&VeggieMain.jpg",
-      "images/generated-images/dogcatFood/011-WetDogFoodSalmon&VeggieSide.jpg.png",
-      "images/generated-images/dogcatFood/011-WetDogFoodSalmon&VeggieBack.jpg.png"
+      "images/generated-images/dogcatFood/011-WetDogFoodSalmon&VeggieSide.jpg",
+      "images/generated-images/dogcatFood/011-WetDogFoodSalmon&VeggieBack.jpg"
     ],
     "name": "Salmon And Veggie",
     "origin": "The USA",
@@ -379,8 +379,8 @@ const products = [
     "id": 16,
     "imagesSrc": [
       "images/generated-images/dogcatFood/016-DogTreatsTrainingBitesMain.jpg",
-      "images/generated-images/dogcatFood/016-DogTreatsTrainingBitesSide.jpg",
-      "images/generated-images/dogcatFood/016-DogTreatsTrainingBitesBack.jpgg"
+      "images/generated-images/dogcatFood/016-DogTreatsTrainingBitesSite.jpg",
+      "images/generated-images/dogcatFood/016-DogTreatsTrainingBitesBack.jpg"
     ],
     "name": "Training Bites",
     "origin": "The USA",
@@ -453,7 +453,7 @@ const products = [
     "id": 19,
     "imagesSrc": [
       "images/generated-images/dogcatFood/019DogTreatsSoftChewsMain.jpg",
-      "images/generated-images/dogcatFood/019DogTreatsSoftChewsSide.jpg",
+      "images/generated-images/dogcatFood/019DogTreatsSoftChewsSite.jpg",
       "images/generated-images/dogcatFood/019DogTreatsSoftChewsBack.jpg"
     ],
     "name": "Soft Chews",

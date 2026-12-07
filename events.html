@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Events &amp; Promotions - PAWLY</title>
+    <link rel="stylesheet" href="css/style.css">
+   <link rel="shortcut icon" href="images/Products/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header class="site-header">
+  <a href="index.html" class="brand" accesskey="h">
+    <img src="images/pawlyLogo.jpeg" alt=" Pawly Logo" class="site-logo">
+    <span>PAWLY</span>
+</a>
+        <button class="toggler" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+       <nav class="navbar">
+    <ul class="nav-links">
+        <li><a href="index.html" accesskey="o">H<u class="access-key">o</u>me</a></li>
+        <li class="dropdown">
+            <a href="#" class="drop-toggle" aria-haspopup="true" aria-expanded="false" accesskey="s"><u class="access-key">S</u>hop ▾</a>
+            <ul class="dropdown-menu">
+               <li><a href="foodtreats.html" accesskey="t">Food &amp; <u class="access-key">T</u>reats</a></li>
+                <li><a href="feedingequipment.html" accesskey="q">E<u class="access-key">q</u>uipment</a></li>
+            </ul>
+        </li>
+        <li><a href="subscription.html" accesskey="u">S<u class="access-key">u</u>bscription</a></li>
+        <li><a href="events.html" class="active" accesskey="w"><u class="access-key">W</u>orkshops &amp; Events</a></li>
+        <li><a href="cart.html" accesskey="c">🛒 <u class="access-key">C</u>art</a></li>
+        <li><a href="contact.html" accesskey="n">Co<u class="access-key">n</u>tact</a></li>
+        <li class="dropdown">
+            <a href="#" class="drop-toggle" aria-haspopup="true" aria-expanded="false" accesskey="a"><u class="access-key">A</u>bout Us ▾</a>
+            <ul class="dropdown-menu">
+               <li><a href="ourstory.html" accesskey="r">Ou<u class="access-key">r</u> Story</a></li>
+                <li><a href="team.html" accesskey="t"><u class="access-key">W</u>hyPawly</a></li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+    </header>
+
+    <main>
+        <!-- Hero Section with Past Workshops Slideshow -->
+        <section class="events-hero">
+            <span class="sub-heading">PLAY, LEARN &amp; CELEBRATE</span>
+            <h1>PAWLY PET EVENTS &amp; ACTIVITIES</h1>
+              <p>Celebrate your furry friends with PAWLY! Explore our past pet events and reserve a spot for upcoming activities.</p>
+
+
+            <!-- Slideshow Container -->
+            <div class="slideshow-container">
+                <div class="slide fade active">
+                    <img src="images/Products/pawlyPetPlayMeetup.png" alt="PAWLY pets and owners at a community event">
+                    <div class="slide-caption">
+                        <h2>PAWLY Pet Play &amp; Meet-Up Day</h2>
+                         <p>Pet lovers and their furry companions came together for a fun day of play, socializing, and treats.</p>
+                    </div>
+                </div>
+
+                <div class="slide fade">
+                    <img src="images/Products/cozyPuppyandKittenCuddle.png" alt="Puppy and kitten cuddling at a PAWLY event">
+                    <div class="slide-caption">
+                         <h2>Happy Paws Treat-Making Workshop</h2>
+                         <p>Guests explored pet-friendly treat ideas and learned how to make snack time extra special.</p>
+                    </div>
+                </div>
+
+                <div class="slide fade">
+                    <img src="images/Products/cozyPuppyandKittenPlaytime.png" alt="PAWLY dog and cat care workshop">
+                    <div class="slide-caption">
+                          <h2>Pet Care Tips &amp; Grooming Session</h2>
+                          <p>Pet owners shared helpful grooming routines and everyday care tips for happier, healthier pets.</p>
+                    </div>
+                </div>
+
+                <!-- Controls -->
+                <button class="slide-btn prev" onclick="changeSlide(-1)">&#10094;</button>
+                <button class="slide-btn next" onclick="changeSlide(1)">&#10095;</button>
+
+                <!-- Indicator Dots -->
+                <div class="dots-box">
+                    <span class="dot active" onclick="goToSlide(1)"></span>
+                    <span class="dot" onclick="goToSlide(2)"></span>
+                    <span class="dot" onclick="goToSlide(3)"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Promotions Section  -->
+<section class="promo-section" id="promotions">
+    <div class="section-header">
+        <span class="sub-heading">PAWLY SPECIAL OFFERS</span>
+         <h3>PET PROMOTIONS &amp; SEASONAL DEALS</h3>
+    </div>
+    <div class="promo-grid">
+        <!-- New Year Promotion Card -->
+        <div class="promo-card" id="new-year-promo" style="background-image: linear-gradient(135deg, rgba(61, 53, 49, 0.11) 30%, rgba(81, 65, 61, 0.75) 100%), url('images/Products/newyearpromo.png');">
+            <div class="promo-content">
+                <span class="promo-tag">NEW YEAR OFFER</span>
+                  <h4>New Year Pawty Promotion</h4>
+                 <p>Start the new year with something special for your pets! Enjoy seasonal savings on selected dog food, cat food, treats, and pet essentials.</p>
+            </div>
+        </div>
+
+        <!-- Christmas / Holiday Promotion Card -->
+        <div class="promo-card" id="christmas-promo" style="background-image: linear-gradient(135deg, rgba(61, 53, 49, 0.11) 30%, rgba(81, 65, 61, 0.75) 100%), url('images/Products/christmasPromo.jpeg');">
+            <div class="promo-content">
+                <span class="promo-tag highlight">HOLIDAY OFFER</span>
+                <h4>PAWLY Christmas Pawty</h4>
+                <p>Make the holidays extra special with festive pet gift boxes, tasty treats, toys, and seasonal offers for your furry family members.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <!-- Upcoming Workshops Grid -->
+        <section class="events-section">
+            <div class="section-header">
+                <span class="sub-heading">UPCOMING PAWLY EVENTS</span>
+                <h3>REGISTER FOR AN EVENT</h3>
+            </div>
+            <div class="events-grid">
+                <!-- Event 1 -->
+                <!-- PAWLY Pet Play Day Event Card -->
+        <article class="event-card" id="tasting-event">
+            <div class="event-header">
+                <span class="event-type community">SPECIAL EVENT</span>
+                <span class="event-price free">LIMITED SEATS</span>
+            </div>
+            <h3>🐾 PAWLY Pet Play &amp; Social Day</h3>
+           <ul class="event-details">
+                <li><span>🗓️ Schedule:</span> Every Saturday</li>
+                  <li><span>🕒 Time:</span> 10:00 AM - 12:00 PM</li>
+                 <li><span>📍 Location:</span> PAWLY Event Space</li>
+            </ul>
+            <p class="event-desc">Bring your pets for a friendly meet-up with playtime, photo spots, fun activities, and tasty PAWLY treats.</p>
+            <a href="#register-form" class="event-btn">RSVP NOW</a>
+        </article>
+
+                <!-- Event 2 -->
+                <article class="event-card">
+                    <div class="event-header">
+                        <span class="event-type community">COMMUNITY</span>
+                        <span class="event-price free">FREE ENTRY</span>
+                    </div>
+                      <h3>🐶 Pet Treat Discovery Day</h3>
+                    <ul class="event-details">
+                        <li><span>🗓️ Schedule:</span> Every Sunday</li>
+                        <li><span>🕒 Time:</span> 1:00 PM - 2:30 PM</li>
+                        <li><span>📍 Location:</span> PAWLY Event Space</li>
+                    </ul>
+                    <p class="event-desc">Discover a variety of pet treats and learn how to choose suitable snacks for your dogs and cats.</p>
+                    <a href="#register-form" class="event-btn">REGISTER</a>
+                </article>
+
+                <!-- Event 3 -->
+                <article class="event-card">
+                    <div class="event-header">
+                        <span class="event-type masterclass">MASTERCLASS</span>
+                        <span class="event-price">$50 / Person</span>
+                    </div>
+                    <h3>🧼 Pet Grooming &amp; Care Masterclass</h3>
+                    <ul class="event-details">
+                        <li><span>🗓️ Schedule:</span> 1st Friday / Month</li>
+                        <li><span>🕒 Time:</span> 2:00 PM - 4:00 PM</li>
+                        <li><span>📍 Location:</span> PAWLY Event Space</li>
+                    </ul>
+                    <p class="event-desc">Learn practical grooming basics, coat care, hygiene routines, and simple ways to keep your pets comfortable.</p>
+                    <a href="#register-form" class="event-btn">BOOK SPOT</a>
+                </article>
+
+                <!-- Event 4 -->
+                <article class="event-card">
+                    <div class="event-header">
+                        <span class="event-type stream">LIVE STREAM</span>
+                        <span class="event-price free">FREE ACCESS</span>
+                    </div>
+                    <h3>💻 Virtual Pet Care Q&amp;A</h3>
+                    <ul class="event-details">
+                        <li><span>🗓️ Schedule:</span> Bi-Weekly Wednesday</li>
+                        <li><span>🕒 Time:</span> 7:00 PM - 8:00 PM</li>
+                        <li><span>📍 Location:</span> Online Live Session</li>
+                    </ul>
+                    <p class="event-desc">Join our online session to ask questions about pet food, daily care, product choices, and subscription benefits.</p>
+                    <a href="#register-form" class="event-btn">JOIN SESSION</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Latest Updates Section -->
+        <section class="updates-section">
+            <div class="section-header">
+                <span class="sub-heading">PAWLY NEWS &amp; ANNOUNCEMENTS</span>
+                <h3>LATEST COMMUNITY UPDATES</h3>
+            </div>
+            <div class="updates-grid">
+                <article class="update-card">
+                    <span class="update-date">Dec 02, 2026</span>
+                      <h4>PAWLY Weekly Pet Community Events</h4>
+                    <p>Join our growing pet community for regular meet-ups, helpful care sessions, and fun activities for pets and owners.</p>
+                </article>
+                <article class="update-card">
+                    <span class="update-date">Dec 25, 2026</span>
+                    <h4>New Pet Food &amp; Treats Have Arrived</h4>
+                    <p>Explore PAWLY's selection of dog food, cat food, treats, and everyday essentials for your furry companions.</p>
+                </article>
+                <article class="update-card">
+                    <span class="update-date">Dec 18, 2026</span>
+                     <h4>More PAWLY Subscription Benefits</h4>
+                    <p>Enjoy convenient deliveries, member discounts, and special gifts with selected PAWLY subscription plans.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Registration Form Section -->
+        <section id="register-form" class="registration-section">
+            <div class="form-container">
+                <span class="sub-heading">JOIN A PAWLY EVENT</span>
+                  <h3>REGISTER FOR AN EVENT</h3>
+                <form class="event-form" action="#" method="POST">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullname">Full Name</label>
+                            <input type="text" id="fullname" name="fullname" placeholder="e.g. PAWLY" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="e.g. pawly@example.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="event-select">Select PAWLY Event</label>
+                        <select id="event-select" name="event-select" required>
+                            <option value="" disabled selected>Choose an event...</option>
+                            <option value="pet-play">PAWLY Pet Play &amp; Social Day (Limited Seats)</option>
+                            <option value="treat-day">Pet Treat Discovery Day (Free)</option>
+                            <option value="grooming">Pet Grooming &amp; Care Masterclass ($50/person)</option>
+                            <option value="virtual">Virtual Pet Care Q&amp;A (Free)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date">Preferred Date</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="notes">Special Requests /  Pet Information</label>
+                             <textarea id="notes" name="notes" rows="4" placeholder="Tell us your pet type, age, or any special requirements..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">CONFIRM REGISTRATION</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Scroll To Top Button -->
+<button id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top" title="Scroll to top">
+    &#8593; <!-- Up Arrow Icon -->
+</button>
+
+<!-- Workshop Reservation Success Modal -->
+<div class="reservation-modal-overlay" id="reservationSuccessModal">
+    <div class="reservation-modal-card">
+        <div class="reservation-success-icon">🎟️</div>
+        <h2>You're Registered!</h2>
+         <p class="reservation-success-subtitle">Your PAWLY event registration is confirmed.</p>
+        <p class="reservation-success-msg">
+            Your spot is reserved! Check your email for event details, schedule information, and helpful tips before joining the PAWLY pet event.
+        </p>
+        <button class="reservation-modal-btn" id="closeReservationModalBtn">DONE</button>
+    </div>
+</div>
+
+    </main>
+      <script src="js/slideshow.js"></script>
+      <script src="js/registerevent.js"></script>
+
+   <!-- Footer Section -->
+<footer class="site-footer">
+    <div class="footer-container">
+
+        <!-- Top Main Footer Grid -->
+        <div class="footer-grid">
+
+            <!-- Brand Column -->
+            <div class="footer-brand-col">
+                <h3 class="footer-logo">Pawly</h3>
+                <p class="footer-bio">
+                    Love in Every Bite.
+We believe every paw deserves the best. PAWLY brings delicious, quality food and thoughtful care to dogs and cats, helping your furry family members live happier, healthier lives.
+🐾 Happy pets, happy hearts.
+                </p>
+                <div class="footer-socials">
+                    <!-- Instagram Icon -->
+                    <a href="#" aria-label="Instagram">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <!-- Twitter / X Icon -->
+                    <a href="#" aria-label="Twitter">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                    </a>
+                    <!-- YouTube Icon -->
+                    <a href="#" aria-label="YouTube">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.96 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.96 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.96-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"></path><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor"></polygon></svg>
+                    </a>
+                    <!-- GitHub / Code Icon -->
+                    <a href="#" aria-label="GitHub">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                    </a>
+                </div>
+                <div class="footer-reviews-badge">
+                    <span>Glowing Reviews on <strong>Pet Food</strong> &amp; <strong>Feedingequipment</strong></span>
+                </div>
+            </div>
+
+            <!-- Column 1: Shop -->
+          <div class="footer-links-col">
+            <h4>Shop Pet Food</h4>
+            <ul>
+              <li><a href="foodtreats.html">Premium Dry Dog Food</a></li>
+              <li><a href="foodtreats.html">Premium Wet Dog Food</a></li>
+              <li><a href="foodtreats.html">Premium Dry Cat Food</a></li>
+              <li><a href="foodtreats.html">Premium Wet Cat Food</a></li>
+              <li><a href="foodtreats.html">Treats</a></li>
+              <li><a href="subscription.html">Bi-Weekly Subscriptions</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 2: Equipment -->
+            <div class="footer-links-col">
+                <h4>Equipment</h4>
+                <ul>
+                    <li><a href="feedingequipment.html">Feeding Bowls</a></li>
+                    <li><a href="feedingequipment.html">Water Dispensers</a></li>
+                    <li><a href="feedingequipment.html">Water Dispensers</a></li>
+                    <li><a href="feedingequipment.html">Pet Accessories</a></li>
+                    <li><a href="feedingequipment.html">Travel Accessories</a></li>
+                </ul>
+            </div>
+
+          <!-- Column 3: Company & Support -->
+          <div class="footer-links-col">
+            <h4>Pawly</h4>
+            <ul>
+              <li><a href="ourstory.html">About Our Product</a></li>
+              <li><a href="events.html">PAWLY Christmas Pawty</a></li>
+              <li><a href="contact.html">Wholesale &amp; Partners</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+              <li><a href="#">System Status</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Middle Section: Accepted Payments Showcase (Styled Badges) -->
+        <div class="footer-payments-section">
+            <h5 class="payments-title">Accepted Payments</h5>
+            <div class="payments-grid">
+                <div class="pay-badge visa"><span>VISA</span></div>
+                <div class="pay-badge mastercard"><span>Mastercard</span></div>
+                <div class="pay-badge amex"><span>AMEX</span></div>
+                <div class="pay-badge discover"><span>DISCOVER</span></div>
+                <div class="pay-badge afterpay"><span>afterpay</span></div>
+                <div class="pay-badge humm"><span>humm</span></div>
+                <div class="pay-badge paypal"><span>PayPal</span></div>
+                <div class="pay-badge jcb"><span>JCB</span></div>
+            </div>
+        </div>
+
+         <!-- Bottom Copyright & Legal Bar -->
+        <div class="footer-bottom-bar">
+          <p>&copy; 2026 Pawly, Inc. All Rights Reserved.</p>
+          <div class="footer-legal-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Cookie Preferences</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+     <script src="js/scrollBtn.js"></script>
+
+    <!-- Mobile navigation script -->
+    <script>
+        const toggler = document.querySelector('.toggler');
+        const navLinks = document.querySelector('.nav-links');
+        toggler.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

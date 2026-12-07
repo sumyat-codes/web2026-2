@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Subscription - PAWLY</title>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="shortcut icon" href="images/Products/favicon.ico" type="images/x-icon">
+    </head>
+    <body>
+       <header class="site-header">
+  <a href="index.html" class="brand" accesskey="h">
+    <img src="images/pawlyLogo.jpeg" alt="Pawly Logo" class="site-logo">
+    <span>PAWLY</span>
+</a>
+    <button class="toggler" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="navbar">
+    <ul class="nav-links">
+        <li><a href="index.html" accesskey="o">H<u class="access-key">o</u>me</a></li>
+        <li class="dropdown">
+            <a href="#" class="drop-toggle" aria-haspopup="true" aria-expanded="false" accesskey="s"><u class="access-key">S</u>hop ▾</a>
+            <ul class="dropdown-menu">
+            <li><a href="foodtreats.html" accesskey="t">Food &amp; <u class="access-key">T</u>reats</a></li>
+                <li><a href="feedingequipment.html" accesskey="q">E<u class="access-key">q</u>uipment</a></li>
+            </ul>
+        </li>
+        <li><a href="subscription.html" class="active" accesskey="u">S<u class="access-key">u</u>bscription</a></li>
+        <li><a href="events.html" accesskey="w"><u class="access-key">W</u>orkshops &amp; Events</a></li>
+        <li><a href="cart.html" accesskey="c">🛒 <u class="access-key">C</u>art</a></li>
+        <li><a href="contact.html" accesskey="n">Co<u class="access-key">n</u>tact</a></li>
+        <li class="dropdown">
+            <a href="#" class="drop-toggle" aria-haspopup="true" aria-expanded="false" accesskey="a"><u class="access-key">A</u>bout Us ▾</a>
+            <ul class="dropdown-menu">
+                <li><a href="ourstory.html" accesskey="r">Ou<u class="access-key">r</u> Story</a></li>
+                <li><a href="team.html" accesskey="t"><u class="access-key">W</u>hyPawly</a></li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+</header>
+
+        <main>
+            <!-- Subscription Hero Video Section -->
+    <section class="video-hero">
+        <video class="video-hero-bg" autoplay loop muted playsinline poster="images/Products/submain.png">
+            <source src="videos/subvideo.MP4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="video-hero-overlay"></div>
+        <div class="video-hero-content">
+            <h1>Happiness Delivered for Every Paw!</h1>
+            <p> Make your pets happier with PAWLY subscriptions.
+            Get their favorite food, tasty treats, and essential
+            supplies delivered right to your doorstep.</p>
+            <div class="hero-btn-group">
+                <a href="events.html" class="hero-btn primary-btn">Learn more about Events</a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Save & Savor Subscription Feature Section -->
+<section class="save-savor-section">
+    <div class="save-savor-container">
+        <!-- Left Side: Product Showcase Image -->
+        <div class="save-savor-media">
+            <img src="images/Products/submain.png" alt="Pawly Subscriptions">
+        </div>
+
+        <!-- Right Side: Descriptive Content -->
+        <div class="save-savor-content">
+            <span class="sub-heading"> PAWLY Subscription Benefits</span>
+            <h2>HAPPY PAWS, HAPPY SAVINGS!</h2>
+
+            <div class="info-block">
+                <h3>Exclusive Member Discounts</h3>
+                <p> Save more on your favorite pet products
+                    with special subscription discounts
+                    and exclusive member offers.</p>
+            </div>
+
+            <div class="info-block highlight-box">
+                <h3>PAWLY Subscription Benefits</h3>
+                <p><strong>For Your Pets:</strong> Enjoy <strong>10% off</strong> every recurring order,
+        plus exclusive member rewards and special gifts
+        for your furry friends.</p>
+            </div>
+
+            <a href="#subscription-plans" class="save-savor-btn"> EXPLORE SUBSCRIPTIONS</a>
+        </div>
+    </div>
+</section>
+
+<!-- Subscription Plans Section -->
+<section class="plans-section" id="subscription-plans">
+    <div class="plans-header">
+        <span class="sub-heading">Choose Your Frequency</span>
+        <h2>PAWLY SUBSCRIPTION PLANS</h2>
+        <p>  Happy pets, happy savings!
+            Choose your preferred delivery schedule
+            and keep your pets stocked with their
+            favorite food, treats, and essentials.</p>
+    </div>
+
+    <div class="plans-grid">
+        <!-- Plan 1: Weekly Saver -->
+        <div class="plan-card">
+            <div class="plan-badge-box plan-bg-1">
+                <div class="plan-discount">10% OFF</div>
+                <div class="plan-deliveries">4 DELIVERIES / MONTH</div>
+            </div>
+            <div class="plan-details">
+                <h3>WEEKLY Paw SAVER</h3>
+                <p class="plan-subtext">Fresh pet food and treats delivered every week</p>
+                <div class="plan-price">$18.00 <span>/ week</span></div>
+                <ul class="plan-features">
+                    <li>1 Pet Food Pack per week</li>
+                    <li>Free Surprise Pet Treat</li>
+                    <li>Pause or cancel anytime</li>
+                </ul>
+               <button class="plan-btn" onclick="openSubModal('Weekly Saver', 18.00)">SUBSCRIBE NOW</button>
+            </div>
+        </div>
+
+        <!-- Plan 2: Bi-Weekly Paw Care (Popular Badge) -->
+
+<div class="plan-card featured-plan">
+    <div class="plan-badge-box plan-bg-2">
+        <span class="popular-tag">MOST POPULAR 🔥</span>
+        <div class="plan-discount">12.5% OFF</div>
+        <div class="plan-deliveries">2 DELIVERIES / MONTH</div>
+    </div>
+            <div class="plan-details">
+                <h3>BI-WEEKLY PAW CARE</h3>
+                <p class="plan-subtext"> Balanced pet essentials delivered every 2 weeks</p>
+                <div class="plan-price">$31.50 <span>/ month</span></div>
+                <ul class="plan-features">
+                    <li>2 Pet Food Packs per month</li>
+                    <li>Free Pet Treats & Toys</li>
+                    <li>Free Shipping Included</li>
+                    <li>Pause or cancel anytime</li>
+                </ul>
+               <button class="plan-btn highlight-btn" onclick="openSubModal('Bi-Weekly Brew', 31.50)">SUBSCRIBE NOW</button>
+            </div>
+        </div>
+
+        <!-- Plan 3: Monthly Paw Box -->
+        <div class="plan-card">
+            <div class="plan-badge-box plan-bg-3">
+                <div class="plan-discount">15% OFF</div>
+                <div class="plan-deliveries">1 DELIVERY / MONTH</div>
+            </div>
+            <div class="plan-details">
+                <h3>MONTHLY PAW BOX</h3>
+                <p class="plan-subtext"> A curated monthly box of pet food, treats, and toys</p>
+                <div class="plan-price">$22.00 <span>/ month</span></div>
+                <ul class="plan-features">
+                     <li>1 Monthly Pet Essentials Box</li>
+                    <li>Rotating Dog & Cat Treats</li>
+                    <li>Includes Surprise Gifts</li>
+                </ul>
+                <button class="plan-btn" onclick="openSubModal('Monthly Discovery', 22.00)">SUBSCRIBE NOW</button>
+            </div>
+        </div>
+
+        <!-- Plan 4: Quarterly Paw Premium -->
+        <div class="plan-card">
+            <div class="plan-badge-box plan-bg-4">
+                <div class="plan-discount">20% OFF</div>
+                <div class="plan-deliveries">3 MONTH BUNDLE</div>
+            </div>
+            <div class="plan-details">
+                <h3>QUARTERLY PAW PREMIUM</h3>
+                <p class="plan-subtext">Complete pet care essentials for long-term savings</p>
+                <div class="plan-price">$55.00 <span>/ quarter</span></div>
+                <ul class="plan-features">
+                    <li>3 Monthly Pet Essentials Boxes</li>
+                    <li>Maximum 20% Subscription Discount</li>
+                    <li>Exclusive Premium Pet Gifts</li>
+                    <li>Priority Free Shipping</li>
+                </ul>
+                <button class="plan-btn" onclick="openSubModal('Quarterly Master', 55.00)">SUBSCRIBE NOW</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- How It Works Section -->
+<section class="how-it-works-section">
+    <div class="hiw-container">
+        <h2 class="hiw-title">How Our Subscription Works</h2>
+        <p class="hiw-subtitle">Keeping your pets happy and healthy is easy with PAWLY.
+            Get their favorite food and essentials in 3 simple steps.</p>
+
+        <div class="hiw-grid">
+            <!-- Step 1 -->
+            <div class="hiw-card">
+                <div class="hiw-step-num">01</div>
+                <div class="hiw-content">
+                    <h3 class="hiw-step-title">Choose Your Subscription</h3>
+                    <p class="hiw-step-desc">Select your favorite subscription plan
+                        based on your pet's needs, from weekly
+                        deliveries to monthly pet care boxes.</p>
+                </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="hiw-card">
+                <div class="hiw-step-num">02</div>
+                <div class="hiw-content">
+                    <h3 class="hiw-step-title">Customize Your Pet Box</h3>
+                    <p class="hiw-step-desc">Choose your preferred dog or cat food,
+                        delicious treats, and essential pet supplies
+                        to create the perfect box for your furry friend.</p>
+                </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="hiw-card">
+                <div class="hiw-step-num">03</div>
+                <div class="hiw-content">
+                    <h3 class="hiw-step-title">Add To Cart &amp; Enjoy % Save More!</h3>
+                    <p class="hiw-step-desc"> Complete your order and enjoy convenient
+                        home delivery, exclusive member discounts,
+                        and special gifts. Pause or cancel anytime!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Subscription FAQs Section -->
+<section class="sub-faq-section">
+    <div class="faq-container">
+        <h2 class="faq-title">PAWLY SUBSCRIPTION FAQs</h2>
+        <p class="faq-subtitle">Everything you need to know about PAWLY
+            pet food and subscription deliveries.</p>
+
+        <div class="faq-accordion">
+            <!-- FAQ Item 1 -->
+            <div class="faq-item">
+                <button class="faq-header" onclick="toggleFaq(this)">
+                    <span>HOW DO I CHANGE MY DELIVERY DATE?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-content">
+                    <p>You can adjust your upcoming delivery date
+                        anytime by logging into your account and
+                        managing your PAWLY subscription settings.</p>
+                </div>
+            </div>
+
+            <!-- FAQ Item 2 -->
+            <div class="faq-item">
+                <button class="faq-header" onclick="toggleFaq(this)">
+                    <span>HOW DO I CHANGE MY DELIVERY FREQUENCY?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-content">
+                    <p>Easily switch between weekly, bi-weekly,
+                        monthly, or quarterly deliveries through
+                        your subscription settings to match your
+                        pet's food and supply needs.</p>
+                </div>
+            </div>
+
+            <!-- FAQ Item 3 -->
+            <div class="faq-item">
+                <button class="faq-header" onclick="toggleFaq(this)">
+                    <span>HOW DO I CANCEL MY SUBSCRIPTION?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-content">
+                    <p>You can cancel your PAWLY subscription
+                        anytime through your account settings.
+                        There are no complicated cancellation steps.
+                        Your pet's happiness always comes first!</p>
+                </div>
+            </div>
+
+            <!-- FAQ Item 4 -->
+            <div class="faq-item">
+                <button class="faq-header" onclick="toggleFaq(this)">
+                    <span>CAN I CHANGE MY PET FOOD SELECTION?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-content">
+                    <p> Yes! You can customize your subscription
+                        with your preferred dog food, cat food,
+                        treats, and other pet essentials.</p>
+                </div>
+            </div>
+
+            <!-- FAQ Item 5 -->
+            <div class="faq-item">
+                <button class="faq-header" onclick="toggleFaq(this)">
+                    <span>DO YOU OFFER FREE SHIPPING?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-content">
+                    <p>
+                        Yes! Selected PAWLY subscription plans
+                        include free shipping. Check each plan
+                        for its delivery benefits and offers.
+                    </p>
+                </div>
+            </div>
+
+            <!-- FAQ Item 6 -->
+            <div class="faq-item">
+                <button class="faq-header" onclick="toggleFaq(this)">
+                    <span>CAN I PAUSE MY SUBSCRIPTION?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-content">
+                   Yes! You can pause your subscription
+                        whenever you need a break and resume
+                        deliveries when your pet needs them again.
+                    </p>
+                </div>
+            </div>
+
+            <!-- FAQ Item 7 -->
+            <div class="faq-item">
+                <button class="faq-header" onclick="toggleFaq(this)">
+                    <span>WHAT PAYMENT METHODS DO YOU ACCEPT?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-content">
+                    PAWLY accepts various convenient payment methods,
+            including credit cards, debit cards, and other
+            available online payment options at checkout.
+        </p>
+    </div>
+            </div>
+
+            <!-- FAQ Item 8 -->
+            <div class="faq-item">
+                <button class="faq-header" onclick="toggleFaq(this)">
+                    <span>CAN I SUBSCRIBE FOR MULTIPLE PETS?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-content">
+                    Absolutely! You can order food, treats, and
+            essentials for multiple dogs and cats.
+            Simply choose the products and quantities
+            that suit each of your pets.
+        </p>
+    </div>
+            </div>
+
+            <!-- FAQ Item 9 -->
+            <div class="faq-item">
+                <button class="faq-header" onclick="toggleFaq(this)">
+                    <span>HOW CAN I TRACK MY SUBSCRIPTION ORDER?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-content">
+                   Once your order has been shipped, you can
+            check your order status and delivery updates
+            through the order details in your account.
+        </p>
+    </div>
+            </div>
+
+            <!-- FAQ Item 10 -->
+            <div class="faq-item">
+                <button class="faq-header" onclick="toggleFaq(this)">
+                    <span>DO SUBSCRIBERS RECEIVE SPECIAL OFFERS?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-content">
+                   Yes! PAWLY subscribers can enjoy exclusive
+            discounts, seasonal promotions, surprise gifts,
+            and special rewards for their furry friends.
+        </p>
+    </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+        </main>
+
+        <!-- Floating Favorites Widget Button -->
+        <button class="floating-fav-btn" id="floatingFavBtn" aria-label="View Favorited Products">
+            <span class="floating-fav-icon">♥</span>
+            <span class="fav-count-badge" id="favCountBadge">0</span>
+        </button>
+
+        <!-- Favorites panel -->
+        <div class="fav-modal-overlay" id="favModalOverlay">
+            <div class="fav-modal">
+                <div class="fav-modal-header">
+                    <h3>Your Favorites ♥</h3>
+                    <button class="close-fav-modal" id="closeFavModal">&times;</button>
+                </div>
+                <div class="fav-modal-body" id="favModalList">
+                    <p class="empty-msg">No favorited items yet!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Subscription Customization Modal -->
+<div class="qv-modal-overlay" id="subModalOverlay">
+    <div class="qv-modal">
+        <button class="qv-close-btn" id="closeSubModal">&times;</button>
+        <div class="sub-modal-content">
+            <h2 id="selectedPlanTitle">Customize Your Subscription</h2>
+            <p id="selectedPlanPrice" class="sub-modal-price"></p>
+
+            <form id="subPreferencesForm">
+               <!-- Preference 1: Pet Type -->
+                <div class="pref-group">
+                    <label><strong>1. Choose Your Pet Type:</strong></label>
+                    <select id="subPetType" required>
+                        <option value="" disabled selected> Choose your pet type</option>
+                        <option value="Dog">Dog 🐶</option>
+                        <option value="Cat">Cat 🐱</option>
+                        <option value="Both">Both Dog & Cat 🐾</option>
+                    </select>
+                </div>
+
+                 <!-- Preference 2: Food Preference -->
+                <div class="pref-group">
+                    <label><strong>2. Choose Your Product Preference:</strong></label>
+                    <select id="subProductPreference" required>
+                        <option value="" disabled selected>Choose your product preference</option>
+                        <option value="Dry Food">Dry Pet Food</option>
+                        <option value="Wet Food">Wet Pet Food</option>
+                        <option value="Treats">Pet Treats</option>
+                        <option value="Food and Treats">Food & Treats Bundle</option>
+                        <option value="Mixed Products">Mixed Pet Essentials</option>
+                    </select>
+                </div>
+
+               <!-- Gift Option -->
+<div class="pref-group gift-option-group">
+    <label class="checkbox-label">
+        <input type="checkbox" id="isGiftCheck" onchange="toggleGiftFields()">
+        <span>🎁 Send this subscription as a gift?</span>
+    </label>
+</div>
+
+<!-- Hidden Gift Recipient Fields -->
+<div id="giftFields" class="gift-fields-wrapper" style="display: none;">
+    <div class="pref-group">
+        <label for="recipientEmail">Recipient's Email Address:</label>
+        <input type="email" id="recipientEmail" placeholder="friend@example.com">
+    </div>
+
+    <div class="pref-group">
+        <label for="giftMessage">Personal Gift Message:</label>
+        <textarea id="giftMessage" rows="3" placeholder="A little surprise for your furry friend! Enjoy your PAWLY gift. 🐾">
+        </textarea>
+    </div>
+</div>
+
+                <button type="submit" class="save-savor-btn full-width-btn">ADD SUBSCRIPTION TO CART 🛒</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- Scroll To Top Button -->
+<button id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top" title="Scroll to top">
+    &#8593; <!-- Up Arrow Icon -->
+</button>
+
+
+
+       <!-- Footer Section -->
+<footer class="site-footer">
+    <div class="footer-container">
+
+        <!-- Top Main Footer Grid -->
+        <div class="footer-grid">
+
+            <!-- Brand Column -->
+            <div class="footer-brand-col">
+                <h3 class="footer-logo">Pawly</h3>
+                <p class="footer-bio">
+                    Love in Every Bite.
+We believe every paw deserves the best. PAWLY brings delicious, quality food and thoughtful care to dogs and cats, helping your furry family members live happier, healthier lives.
+🐾 Happy pets, happy hearts.
+                </p>
+                <div class="footer-socials">
+                    <!-- Instagram Icon -->
+                    <a href="#" aria-label="Instagram">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <!-- Twitter / X Icon -->
+                    <a href="#" aria-label="Twitter">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                    </a>
+                    <!-- YouTube Icon -->
+                    <a href="#" aria-label="YouTube">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.96 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.96 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.96-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"></path><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor"></polygon></svg>
+                    </a>
+                    <!-- GitHub / Code Icon -->
+                    <a href="#" aria-label="GitHub">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                    </a>
+                </div>
+                <div class="footer-reviews-badge">
+                    <span>Glowing Reviews on <strong>Pet Food</strong> &amp; <strong>Feedingequipment</strong></span>
+                </div>
+            </div>
+
+            <!-- Column 1: Shop  -->
+            <div class="footer-links-col">
+            <h4>Shop Pet Food</h4>
+            <ul>
+              <li><a href="foodtreats.html">Premium Dry Dog Food</a></li>
+              <li><a href="foodtreats.html">Premium Wet Dog Food</a></li>
+              <li><a href="foodtreats.html">Premium Dry Cat Food</a></li>
+              <li><a href="foodtreats.html">Premium Wet Cat Food</a></li>
+              <li><a href="foodtreats.html">Treats</a></li>
+              <li><a href="subscription.html">Bi-Weekly Subscriptions</a></li>
+            </ul>
+          </div>
+
+            <!-- Column 2: Equipment -->
+            <div class="footer-links-col">
+                <h4>Equipment</h4>
+                <ul>
+                    <li><a href="feedingequipment.html">Feeding Bowls</a></li>
+                    <li><a href="feedingequipment.html">Water Dispensers</a></li>
+                    <li><a href="feedingequipment.html">Water Dispensers</a></li>
+                    <li><a href="feedingequipment.html">Pet Accessories</a></li>
+                    <li><a href="feedingequipment.html">Travel Accessories</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Company & Support -->
+          <div class="footer-links-col">
+            <h4>Pawly</h4>
+            <ul>
+              <li><a href="ourstory.html">About Our Product</a></li>
+              <li><a href="events.html">PAWLY Christmas Pawty</a></li>
+              <li><a href="contact.html">Wholesale &amp; Partners</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+              <li><a href="#">System Status</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Middle Section: Accepted Payments Showcase (Styled Badges) -->
+        <div class="footer-payments-section">
+            <h5 class="payments-title">Accepted Payments</h5>
+            <div class="payments-grid">
+                <div class="pay-badge visa"><span>VISA</span></div>
+                <div class="pay-badge mastercard"><span>Mastercard</span></div>
+                <div class="pay-badge amex"><span>AMEX</span></div>
+                <div class="pay-badge discover"><span>DISCOVER</span></div>
+                <div class="pay-badge afterpay"><span>afterpay</span></div>
+                <div class="pay-badge humm"><span>humm</span></div>
+                <div class="pay-badge paypal"><span>PayPal</span></div>
+                <div class="pay-badge jcb"><span>JCB</span></div>
+            </div>
+        </div>
+
+         <!-- Bottom Copyright & Legal Bar -->
+        <div class="footer-bottom-bar">
+          <p>&copy; 2026 Pawly, Inc. All Rights Reserved.</p>
+          <div class="footer-legal-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Cookie Preferences</a>
+          </div>
+        </div>
+      </div>
+</footer>
+        <script src="js/home.js"></script>
+
+        <script src="js/updateSlideshow.js"></script>
+
+        <script src="js/floatingFavbtn.js"></script>
+         <script src="js/scrollBtn.js"></script>
+
+        <!-- Load the product data first -->
+        <script src="js/product.js"></script>
+        <script src="js/quickview.js"></script>
+         <script src="js/subscription.js"></script>
+            <script src="js/FAQs.js"></script>
+
+
+
+    </body>
+</html>

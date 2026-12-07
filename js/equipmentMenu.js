@@ -9,7 +9,7 @@
        { id: 'all-items', label: 'All Items', match: function () { return true; } },
         { id: 'pour-over-drippers', label: 'Feeding Bowls', match: function (p) { return p.group=== 'feeding-bowls'; } },
         { id: 'automatic-feeders', label: 'Feeding Stations', match: function (p) { return p.group === 'feeding-stations'; } },
-        { id: 'grinders-scales', label: 'Water', match: function (p) { return p.group === 'water'; } },
+        { id: 'water', label: 'Water', match: function (p) { return p.group === 'water'; } },
         { id: 'milk-frothers-kettles', label: 'Travel', match: function (p) { return p.group === 'travel'; } },
         { id: 'mugs-cups', label: 'Storage', match: function (p) { return p.group === 'storage'; } },
         { id: 'cleaning-maintenance', label: 'Accessories', match: function (p) { return p.group === 'accessories'; } }

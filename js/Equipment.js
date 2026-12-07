@@ -4,7 +4,7 @@
     "imagesSrc": [
       "images/generated-images/equipment/101-RaisedDoubleBowlSetMain.jpg",
       "images/generated-images/equipment/101-RaisedDoubleBowlSetSide.jpg",
-      "images/generated-images/equipment/101-RaisedDoubleBowlSetBack.jpg"
+      "images/generated-images/equipment/101-RaisedDoubleBowlSetSide.jpg"
     ],
      "name": "Raised Double Bowl Set",
     "category": "Feeding Bowls",
@@ -403,7 +403,7 @@
     "id": 117,
     "imagesSrc": [
      "images/generated-images/equipment/117-CatElevatedFeedingBowlMain.jpg",
-      "images/generated-images/equipment/117-CatElevatedFeedingBowlSide.jpg",
+      "images/generated-images/equipment/117-CatElevatedFeedingBowlSIde.jpg",
       "images/generated-images/equipment/117-CatElevatedFeedingBowlBack.jpg"
     ],
     "name": "Cat Elevated Feeding Bowl",
