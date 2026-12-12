@@ -153,7 +153,8 @@
                     <textarea id="orderNotes" placeholder="Delivery notes, gift notes, or pet feeding preferences..."></textarea>
                 </div>
 
-                <button class="checkout-btn" id="proceedCheckoutBtn">CHECKOUT 🐶</button>
+                <p class="tax-note">PAWLY class project demo: this records an order but does not process a payment.</p>
+                <button class="checkout-btn" id="proceedCheckoutBtn">DEMO CHECKOUT 🐶</button>
             </div>
         </div>
     </div>
@@ -162,10 +163,10 @@
 <div class="checkout-modal-overlay" id="checkoutSuccessModal">
     <div class="checkout-modal-card">
         <div class="checkout-icon">🐶</div>
-        <h2>Thank You for Your Order!</h2>
-        <p class="order-number">Order Ref: <strong>#PW-2026-8942</strong></p>
+        <h2>Demo Order Saved!</h2>
+        <p class="order-number">Order Ref: <strong>—</strong></p>
         <p class="checkout-message">
-            Your order has been successfully placed. We're carefully preparing your furry friend's favorite meals and treats. Get ready to make your pet's day a little happier!
+            Your demo order has been saved to your PAWLY account. No payment was processed.
         </p>
         <button class="checkout-close-btn" id="closeCheckoutModalBtn">Continue Shopping</button>
     </div>
@@ -301,7 +302,10 @@ We believe every paw deserves the best. PAWLY brings delicious, quality food and
 
         <script src="js/updateSlideshow.js"></script>
 
-        <script src="js/floatingFavbtn.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabaseConfig.js"></script>
+  <script src="js/accountNav.js"></script>
+  <script src="js/floatingFavbtn.js"></script>
 
         <!-- Load the product data first -->
         <script src="js/product.js"></script>

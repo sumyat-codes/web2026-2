@@ -10,19 +10,19 @@
         factText.textContent = 'Loading a dog fact…';
 
         try {
-            const response = await fetch('https://dogapi.dog/api/v2/facts?limit=1', {
+            const response = await fetch('/api/pet-fact', {
                 cache: 'no-store'
             });
 
             if (!response.ok) {
-                throw new Error(`Dog API request failed with status ${response.status}`);
+                throw new Error(`Pet fact request failed with status ${response.status}`);
             }
 
             const result = await response.json();
-            const fact = result.data?.[0]?.attributes?.body;
+            const fact = result.fact;
 
             if (typeof fact !== 'string' || !fact.trim()) {
-                throw new Error('Dog API returned no fact.');
+                throw new Error('The server returned no fact.');
             }
 
             factText.textContent = fact;

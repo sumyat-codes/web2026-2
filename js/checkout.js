@@ -1,59 +1,50 @@
-// Checkout Button & Thank You Modal Logic
 document.addEventListener('DOMContentLoaded', () => {
-    // Find the checkout button (matches the button in your screenshot)
-    const checkoutBtn = document.querySelector('.checkout-btn') || document.querySelector('button:has(span)') || document.querySelector('.cart-summary-box button');
-    const checkoutModal = document.getElementById('checkoutSuccessModal');
-    const closeModalBtn = document.getElementById('closeCheckoutModalBtn');
+    const button = document.querySelector('.checkout-btn');
+    const modal = document.getElementById('checkoutSuccessModal');
+    if (!button || !modal) return;
 
-    if (checkoutBtn && checkoutModal) {
-        checkoutBtn.addEventListener('click', (e) => {
-            e.preventDefault();
+    button.addEventListener('click', async event => {
+        event.preventDefault();
+        const cart = typeof getCart === 'function' ? getCart() : [];
+        if (!cart.length) return alert('Your cart is currently empty!');
 
-            // 1. Check if cart is already empty
-            // Assuming your cart data is stored in localStorage or an array variable
-            let cartItems = JSON.parse(localStorage.getItem('cart')) || [];
-            
-            if (cartItems.length === 0) {
-                alert("Your cart is currently empty!");
+        const client = window.pawlySupabase;
+        if (!client) return alert('Connect PAWLY to Supabase first. See js/supabaseConfig.js.');
+        const { data: { user } } = await client.auth.getUser();
+        if (!user) {
+            alert('Please create an account or sign in before checkout.');
+            window.location.href = 'account.html?return=cart.html';
+            return;
+        }
 
-                return;
-;
-            }
-            else{
-                 localStorage.removeItem('cart'); 
-                 document.addEventListener('DOMContentLoaded', renderCart);
-
-            }
-
-            // 2. Clear Cart Data (Same as "Remove All")
-            localStorage.removeItem('cart'); // Or set to []
-            
-            // If you have a renderCart() or updateCartUI() function, call it here
-            if (typeof renderCart === 'function') {
-                renderCart();
-            } else if (typeof updateCartDisplay === 'function') {
-                updateCartDisplay();
-            } else {
-                // Manual fallback: clear cart table / list container if function name differs
-                const cartContainer = document.querySelector('.cart-items-container') || document.querySelector('tbody');
-                if (cartContainer) cartContainer.innerHTML = '<p class="empty-msg">Your cart is empty.</p>';
-            }
-
-            // 3. Update cart badge counter to 0
-            const cartBadge = document.querySelector('.cart-badge');
-            if (cartBadge) cartBadge.textContent = '0';
-
-            // 4. Show Thank You Modal
-            checkoutModal.classList.add('open');
+        button.disabled = true;
+        button.textContent = 'SAVING DEMO ORDER…';
+        const { data, error } = await client.rpc('create_demo_order', {
+            p_items: cart.map(item => ({
+                name: String(item.name || 'PAWLY item'),
+                quantity: Math.max(1, Number(item.quantity) || 1),
+                price: Math.max(0, Number(item.price) || 0)
+            }))
         });
-    }
+        button.disabled = false;
+        button.textContent = 'DEMO CHECKOUT 🐶';
+        if (error) {
+            alert(`Could not save your demo order: ${error.message}`);
+            return;
+        }
 
-    // Close Modal Button Action
-    if (closeModalBtn && checkoutModal) {
-        closeModalBtn.addEventListener('click', () => {
-            checkoutModal.classList.remove('open');
-            // Redirect user to shop page after closing
-            window.location.href = 'index.html'; // or shop.html
-        });
-    }
+        const order = Array.isArray(data) ? data[0] : data;
+        localStorage.removeItem('cart');
+        if (typeof renderCart === 'function') renderCart();
+        const badge = document.querySelector('.cart-badge');
+        if (badge) badge.textContent = '0';
+        modal.querySelector('.order-number strong').textContent = order.order_ref;
+        modal.querySelector('.checkout-message').textContent = 'Your demo order has been saved to your PAWLY account. No payment was processed.';
+        modal.classList.add('open');
+    });
+
+    document.getElementById('closeCheckoutModalBtn')?.addEventListener('click', () => {
+        modal.classList.remove('open');
+        window.location.href = 'account.html';
+    });
 });
